@@ -87,9 +87,9 @@ def point_light(loc, energy=200, color="#ffd9a0", radius=0.5):
 _mats = {}
 
 
-def mat(color, rough=0.75, emit=0.0, name=None):
+def mat(color, rough=0.75, emit=0.0, name=None, unique=False):
     key = (color, rough, emit)
-    if key in _mats:
+    if key in _mats and not unique:
         return _mats[key]
     m = bpy.data.materials.new(name or f"M_{color}")
     m.use_nodes = True
@@ -100,7 +100,8 @@ def mat(color, rough=0.75, emit=0.0, name=None):
     if emit:
         p.inputs["Emission Color"].default_value = hexc(color)
         p.inputs["Emission Strength"].default_value = emit
-    _mats[key] = m
+    if not unique:
+        _mats[key] = m
     return m
 
 
@@ -264,7 +265,11 @@ class Char:
         # tête
         self.head = empty(name + "_head", (x0, y0, z0 + 1.68), H)
         hz = z0 + 2.08
-        box(name + "_skull", (0.78, 0.74, 0.74), (x0, y0, hz), skin, bevel=0.1, parent=self.head)
+        self.skin = skin
+        self.skin_mat = mat(skin, name=name + "_skinmat", unique=True)
+        box(name + "_skull", (0.78, 0.74, 0.74), (x0, y0, hz), material=self.skin_mat, bevel=0.1,
+            parent=self.head)
+        self.c = (x0, y0, hz)
         self.face_planes = {}
         for f in faces:
             p = plane(name + "_face_" + f, (0.7, 0.7), (x0, y0 - 0.376, hz - 0.02),
@@ -283,6 +288,40 @@ class Char:
             for fc in (p.animation_data.action.fcurves if p.animation_data else []):
                 for kp in fc.keyframe_points:
                     kp.interpolation = "CONSTANT"
+
+    # ---- stress : visage rouge + fumée par les oreilles
+    def redden(self, f0, f1, k=1.0, back=None):
+        """Peau -> rouge entre f0 et f1 (k = intensité 0..1). back = image où elle redevient normale."""
+        bc = self.skin_mat.node_tree.nodes["Principled BSDF"].inputs["Base Color"]
+        a, b = Vector(hexc(self.skin)), Vector(hexc("#e0201a"))
+        for f, u in ((f0, 0.0), (f1, k)):
+            bc.default_value = a.lerp(b, u)
+            bc.keyframe_insert("default_value", frame=f)
+        if back:
+            bc.default_value = a
+            bc.keyframe_insert("default_value", frame=back)
+
+    def smoke(self, f0, f1, rate=4):
+        """Bouffées de fumée grise qui sortent des deux oreilles."""
+        x, y, z = self.c
+        i = 0
+        for f in range(f0, f1, rate):
+            for s in (-1, 1):
+                o = sphere(self.name + "_smk", 0.11, (x + s * 0.47, y + 0.05, z), "#e9e9ee",
+                           parent=self.head, seg=8)
+                o.scale = (0.01, 0.01, 0.01)
+                o.keyframe_insert("scale", frame=max(1, f - 1))
+                o.keyframe_insert("location", frame=max(1, f - 1))
+                o.scale = (1, 1, 1)
+                o.keyframe_insert("scale", frame=f)
+                o.location.x += s * 0.35
+                o.location.z += 0.55
+                o.scale = (2.2, 2.2, 2.2)
+                o.keyframe_insert("scale", frame=f + 14)
+                o.keyframe_insert("location", frame=f + 14)
+                o.scale = (0.01, 0.01, 0.01)
+                o.keyframe_insert("scale", frame=f + 20)
+                i += 1
 
     # ---- animations (keys toutes les 2 images)
     def key(self, obj, path, frame):
@@ -412,6 +451,12 @@ def add_hair(ch, style, color, c):
     elif style == "cap":
         box(n + "_cap", (0.86, 0.82, 0.22), (x, y + 0.02, z + 0.42), color, bevel=0.06, parent=P)
         box(n + "_visor", (0.7, 0.4, 0.05), (x, y - 0.5, z + 0.33), color, bevel=0.02, parent=P)
+    elif style == "rasta":
+        # bonnet tricoté rouge / jaune / vert, gros volume à l'arrière
+        cyl(n + "_band_g", 0.45, 0.14, (x, y + 0.02, z + 0.3), "#2e9e44", verts=20, parent=P)
+        cyl(n + "_band_y", 0.48, 0.14, (x, y + 0.05, z + 0.43), "#f6c900", verts=20, parent=P)
+        sphere(n + "_tam", 0.56, (x, y + 0.2, z + 0.6), "#d62828", parent=P, scale=(1.0, 1.12, 0.62))
+        box(n + "_hairback", (0.8, 0.2, 0.4), (x, y + 0.33, z + 0.05), color, bevel=0.05, parent=P)
     elif style == "chef":
         box(n + "_band", (0.84, 0.8, 0.18), (x, y, z + 0.42), "#ffffff", bevel=0.04, parent=P)
         sphere(n + "_toque", 0.42, (x, y, z + 0.7), "#ffffff", parent=P, scale=(1, 1, 0.75))

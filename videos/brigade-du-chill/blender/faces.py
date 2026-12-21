@@ -107,6 +107,10 @@ EXPR = {
     "cool": ("none", None, "smirk"),
     "angry": ("dots", "angry", "frown"),
     "sleep": ("happy", None, "flat"),
+    "snore": ("happy", None, "o"),
+    "cry": ("squeeze", "worried", "open"),
+    "yell": ("squeeze", "angry", "open"),
+    "smug": ("dots", "flat", "smirk"),
 }
 
 
@@ -151,6 +155,24 @@ if __name__ == "__main__":
         "mamie": ("smile", ["round_glasses", "blush"]),
         "mustache_smile": ("smile", ["mustache", "blush"]),
         "student_cool": ("cool", ["sunglasses"]),
+        "julien_cool": ("smile", ["sunglasses"]),
+        "julien_snore": ("snore", ["round_glasses"]),
+        "julien_shock": ("shock", ["round_glasses", "sweat"]),
+        "julien_angry": ("effort", ["round_glasses"]),
+        "julien_cry": ("happy", ["round_glasses", "blush"]),
+        "lea_smile": ("smile", ["blush"]),
+        "lea_yell": ("yell", []),
+        "lea_angry": ("angry", []),
+        "lea_cool": ("happy", ["sunglasses", "blush"]),
+        "kevin_cool": ("cool", ["sunglasses", "mustache"]),
+        "kevin_smug": ("smug", ["mustache"]),
+        "kevin_shock": ("shock", ["mustache", "sweat"]),
+        "kevin_yell": ("yell", ["mustache"]),
+        "baby_happy": ("happy", ["blush"]),
+        "baby_cry": ("cry", []),
+        "barbu_zen": ("sleep", []),
+        "shock_red": ("shock", ["sweat"]),
+        "chill_red_eyes": ("cool", ["sunglasses"]),
     }
     for name, (e, o) in presets.items():
         make_face(e, o, os.path.join(out, name + ".png"))

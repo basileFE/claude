@@ -1,0 +1,464 @@
+[
+ {
+  "id": "A1",
+  "type": "vo",
+  "file": "../audio_v5/nA.mp3",
+  "src_in": 0.06,
+  "src_out": 2.75,
+  "at": 0.0,
+  "dur": 2.242
+ },
+ {
+  "id": "A2",
+  "type": "vo",
+  "file": "../audio_v5/nA.mp3",
+  "src_in": 3.0,
+  "src_out": 5.05,
+  "at": 2.342,
+  "dur": 1.708
+ },
+ {
+  "id": "R1",
+  "type": "sfx",
+  "file": "../extraits/refrain_chill_chill_just_vibin_B_naturel.wav",
+  "src_in": 0.0,
+  "src_out": 1.62,
+  "at": 4.1,
+  "dur": 1.62
+ },
+ {
+  "id": "A3",
+  "type": "vo",
+  "file": "../audio_v5/nA.mp3",
+  "src_in": 5.27,
+  "src_out": 7.46,
+  "at": 5.87,
+  "dur": 1.825
+ },
+ {
+  "id": "R2",
+  "type": "sfx",
+  "file": "../extraits/refrain_chill_chill_just_vibin_B_naturel.wav",
+  "src_in": 0.0,
+  "src_out": 1.62,
+  "at": 7.745,
+  "dur": 1.62
+ },
+ {
+  "id": "A4",
+  "type": "vo",
+  "file": "../audio_v5/nA.mp3",
+  "src_in": 7.5,
+  "src_out": 9.79,
+  "at": 9.515,
+  "dur": 1.908
+ },
+ {
+  "id": "R3",
+  "type": "sfx",
+  "file": "../extraits/refrain_chill_chill_just_vibin_B_naturel.wav",
+  "src_in": 0.0,
+  "src_out": 1.62,
+  "at": 11.473,
+  "dur": 1.62
+ },
+ {
+  "id": "A5",
+  "type": "vo",
+  "file": "../audio_v5/nA.mp3",
+  "src_in": 9.88,
+  "src_out": 11.16,
+  "at": 13.243,
+  "dur": 1.067
+ },
+ {
+  "id": "R4",
+  "type": "sfx",
+  "file": "../extraits/refrain_chill_chill_just_vibin_B_naturel.wav",
+  "src_in": 0.0,
+  "src_out": 1.62,
+  "at": 14.61,
+  "dur": 1.62
+ },
+ {
+  "id": "A6",
+  "type": "vo",
+  "file": "../audio_v5/nA.mp3",
+  "src_in": 11.19,
+  "src_out": 16.22,
+  "at": 16.33,
+  "dur": 4.192
+ },
+ {
+  "id": "G",
+  "type": "sfx",
+  "file": "../extraits/facile_a_grasp_large.wav",
+  "src_in": 0.0,
+  "src_out": 3.52,
+  "at": 20.572,
+  "dur": 3.52
+ },
+ {
+  "id": "R5",
+  "type": "sfx",
+  "file": "../extraits/refrain_chill_chill_just_vibin_B_naturel.wav",
+  "src_in": 0.0,
+  "src_out": 1.62,
+  "at": 24.142,
+  "dur": 1.62
+ },
+ {
+  "id": "T1",
+  "type": "thud",
+  "at": 25.762,
+  "dur": 0.5
+ },
+ {
+  "id": "A7",
+  "type": "vo",
+  "file": "../audio_v5/nA.mp3",
+  "src_in": 16.7,
+  "src_out": 20.84,
+  "at": 25.912,
+  "dur": 3.45
+ },
+ {
+  "id": "R6",
+  "type": "sfx",
+  "file": "../extraits/refrain_chill_chill_just_vibin_B_naturel.wav",
+  "src_in": 0.0,
+  "src_out": 1.62,
+  "at": 29.462,
+  "dur": 1.62
+ },
+ {
+  "id": "T2",
+  "type": "thud",
+  "at": 31.082,
+  "dur": 0.5
+ },
+ {
+  "id": "B1",
+  "type": "vo",
+  "file": "../audio_v5/nB.mp3",
+  "src_in": 0.07,
+  "src_out": 4.3,
+  "at": 31.182,
+  "dur": 3.525
+ },
+ {
+  "id": "B2",
+  "type": "vo",
+  "file": "../audio_v5/nB.mp3",
+  "src_in": 4.6,
+  "src_out": 7.08,
+  "at": 34.807,
+  "dur": 2.067
+ },
+ {
+  "id": "R7",
+  "type": "sfx",
+  "file": "../extraits/refrain_chill_chill_just_vibin_B_naturel.wav",
+  "src_in": 0.0,
+  "src_out": 1.62,
+  "at": 37.223,
+  "dur": 1.62
+ },
+ {
+  "id": "B3",
+  "type": "vo",
+  "file": "../audio_v5/nB.mp3",
+  "src_in": 7.4,
+  "src_out": 12.05,
+  "at": 38.943,
+  "dur": 3.875
+ },
+ {
+  "id": "B4",
+  "type": "vo",
+  "file": "../audio_v5/nB.mp3",
+  "src_in": 12.42,
+  "src_out": 14.6,
+  "at": 42.918,
+  "dur": 1.817
+ },
+ {
+  "id": "R8",
+  "type": "sfx",
+  "file": "../extraits/refrain_chill_chill_just_vibin_B_naturel.wav",
+  "src_in": 0.0,
+  "src_out": 1.62,
+  "at": 45.035,
+  "dur": 1.62
+ },
+ {
+  "id": "B5",
+  "type": "vo",
+  "file": "../audio_v5/nB.mp3",
+  "src_in": 14.95,
+  "src_out": 17.8,
+  "at": 46.755,
+  "dur": 2.375
+ },
+ {
+  "id": "T3",
+  "type": "thud",
+  "at": 49.13,
+  "dur": 0.5
+ },
+ {
+  "id": "C1",
+  "type": "vo",
+  "file": "../audio_v5/nC.mp3",
+  "src_in": 1.48,
+  "src_out": 3.26,
+  "at": 49.23,
+  "dur": 1.483
+ },
+ {
+  "id": "L",
+  "type": "sfx",
+  "file": "../extraits/literally.wav",
+  "src_in": 0.0,
+  "src_out": 0.91,
+  "at": 50.763,
+  "dur": 0.91
+ },
+ {
+  "id": "C2",
+  "type": "vo",
+  "file": "../audio_v5/nC.mp3",
+  "src_in": 4.2,
+  "src_out": 7.1,
+  "at": 51.773,
+  "dur": 2.417
+ },
+ {
+  "id": "R9",
+  "type": "sfx",
+  "file": "../extraits/refrain_chill_chill_just_vibin_B_naturel.wav",
+  "src_in": 0.0,
+  "src_out": 1.62,
+  "at": 54.29,
+  "dur": 1.62
+ },
+ {
+  "id": "C3",
+  "type": "vo",
+  "file": "../audio_v5/nC.mp3",
+  "src_in": 7.72,
+  "src_out": 9.9,
+  "at": 56.06,
+  "dur": 1.817
+ },
+ {
+  "id": "C4",
+  "type": "vo",
+  "file": "../audio_v5/nC.mp3",
+  "src_in": 10.28,
+  "src_out": 13.95,
+  "at": 57.977,
+  "dur": 3.058
+ },
+ {
+  "id": "T4",
+  "type": "thud",
+  "at": 61.035,
+  "dur": 0.5
+ },
+ {
+  "id": "LE1",
+  "type": "vo",
+  "file": "../audio_v5/lea.mp3",
+  "src_in": 0.14,
+  "src_out": 1.76,
+  "at": 61.135,
+  "dur": 1.35
+ },
+ {
+  "id": "R10",
+  "type": "sfx",
+  "file": "../extraits/refrain_chill_chill_just_vibin_B_naturel.wav",
+  "src_in": 0.0,
+  "src_out": 1.62,
+  "at": 62.585,
+  "dur": 1.62
+ },
+ {
+  "id": "D1",
+  "type": "vo",
+  "file": "../audio_v5/nD.mp3",
+  "src_in": 1.36,
+  "src_out": 2.2,
+  "at": 64.255,
+  "dur": 0.7
+ },
+ {
+  "id": "K1",
+  "type": "vo",
+  "file": "../audio_v5/kevin.mp3",
+  "src_in": 0.14,
+  "src_out": 2.3,
+  "at": 65.105,
+  "dur": 1.8
+ },
+ {
+  "id": "CH",
+  "type": "sfx",
+  "file": "../extraits/chill_seul_2_long.wav",
+  "src_in": 0.0,
+  "src_out": 0.41,
+  "at": 66.905,
+  "dur": 0.41
+ },
+ {
+  "id": "D2",
+  "type": "vo",
+  "file": "../audio_v5/nD.mp3",
+  "src_in": 4.38,
+  "src_out": 7.48,
+  "at": 67.465,
+  "dur": 2.583
+ },
+ {
+  "id": "R11",
+  "type": "sfx",
+  "file": "../extraits/refrain_chill_chill_just_vibin_B_naturel.wav",
+  "src_in": 0.0,
+  "src_out": 1.62,
+  "at": 70.098,
+  "dur": 1.62
+ },
+ {
+  "id": "D3",
+  "type": "vo",
+  "file": "../audio_v5/nD.mp3",
+  "src_in": 8.02,
+  "src_out": 9.96,
+  "at": 71.818,
+  "dur": 1.617
+ },
+ {
+  "id": "LE2",
+  "type": "vo",
+  "file": "../audio_v5/lea.mp3",
+  "src_in": 2.44,
+  "src_out": 3.62,
+  "at": 73.535,
+  "dur": 0.983
+ },
+ {
+  "id": "K2",
+  "type": "vo",
+  "file": "../audio_v5/kevin.mp3",
+  "src_in": 3.4,
+  "src_out": 5.25,
+  "at": 74.618,
+  "dur": 1.542
+ },
+ {
+  "id": "R12",
+  "type": "sfx",
+  "file": "../extraits/refrain_chill_chill_just_vibin_B_naturel.wav",
+  "src_in": 0.0,
+  "src_out": 1.62,
+  "at": 76.16,
+  "dur": 1.62
+ },
+ {
+  "id": "LE3",
+  "type": "vo",
+  "file": "../audio_v5/lea.mp3",
+  "src_in": 3.66,
+  "src_out": 5.25,
+  "at": 77.88,
+  "dur": 1.325
+ },
+ {
+  "id": "D5",
+  "type": "vo",
+  "file": "../audio_v5/nD.mp3",
+  "src_in": 12.52,
+  "src_out": 14.82,
+  "at": 79.305,
+  "dur": 1.917
+ },
+ {
+  "id": "R13",
+  "type": "sfx",
+  "file": "../extraits/refrain_chill_chill_just_vibin_B_naturel.wav",
+  "src_in": 0.0,
+  "src_out": 1.62,
+  "at": 81.272,
+  "dur": 1.62
+ },
+ {
+  "id": "D6",
+  "type": "vo",
+  "file": "../audio_v5/nD.mp3",
+  "src_in": 15.4,
+  "src_out": 17.95,
+  "at": 82.992,
+  "dur": 2.125
+ },
+ {
+  "id": "D7",
+  "type": "vo",
+  "file": "../audio_v5/nD.mp3",
+  "src_in": 19.94,
+  "src_out": 20.62,
+  "at": 85.267,
+  "dur": 0.567
+ },
+ {
+  "id": "D8",
+  "type": "vo",
+  "file": "../audio_v5/nD.mp3",
+  "src_in": 21.24,
+  "src_out": 23.92,
+  "at": 85.983,
+  "dur": 2.233
+ },
+ {
+  "id": "R14",
+  "type": "sfx",
+  "file": "../extraits/refrain_chill_chill_just_vibin_B_naturel.wav",
+  "src_in": 0.0,
+  "src_out": 1.62,
+  "at": 88.317,
+  "dur": 1.62
+ },
+ {
+  "id": "J1",
+  "type": "vo",
+  "file": "../audio_v5/julien_pmf.mp3",
+  "src_in": 1.1,
+  "src_out": 3.32,
+  "at": 89.987,
+  "dur": 1.85
+ },
+ {
+  "id": "T5",
+  "type": "thud",
+  "at": 91.887,
+  "dur": 0.5
+ },
+ {
+  "id": "R15",
+  "type": "sfx",
+  "file": "../extraits/refrain_chill_chill_just_vibin_B_naturel.wav",
+  "src_in": 0.0,
+  "src_out": 1.62,
+  "at": 92.187,
+  "dur": 1.62
+ },
+ {
+  "id": "END",
+  "type": "pad",
+  "file": null,
+  "src_in": 0,
+  "src_out": 1.1,
+  "at": 93.807,
+  "dur": 1.1
+ }
+]

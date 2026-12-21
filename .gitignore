@@ -3,3 +3,6 @@ videos/*/blender/renders_progress.log
 videos/*/out/tmp/
 __pycache__/
 videos/*/sons_ref/
+videos/*/extraits/
+videos/*/blender/renders_v5/
+videos/*/blender/stills_v5/
