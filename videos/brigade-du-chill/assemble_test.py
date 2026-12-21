@@ -111,7 +111,7 @@ def color_for(v):
 
 
 def gauge_events():
-    x0, y0, w, h = 290, 210, 500, 46
+    x0, y0, w, h = 240, 1430, 600, 56
     ts = MC.ts
     lines = []
     t, step = 4.2, 0.1
@@ -119,8 +119,8 @@ def gauge_events():
         v = gauge_value(t + step / 2)
         fill = max(0.0, min(1.0, v / 100)) * (w - 8)
         a, b = ts(t), ts(t + step)
-        lines.append(f"Dialogue: 3,{a},{b},VO,,0,0,0,,{{\\an7\\pos({x0},{y0 - 52})\\bord0\\shad0"
-                     f"\\fs34\\c&HFFFFFF&\\3c&H000000&\\bord4}}STRESSOMÈTRE  {int(round(v))} %\n")
+        lines.append(f"Dialogue: 3,{a},{b},VO,,0,0,0,,{{\\an7\\pos({x0},{y0 - 72})\\bord0\\shad0"
+                     f"\\fs50\\c&HFFFFFF&\\3c&H000000&\\bord4}}STRESSOMÈTRE  {int(round(v))} %\n")
         lines.append(f"Dialogue: 3,{a},{b},VO,,0,0,0,,{{\\an7\\pos({x0},{y0})\\bord4\\3c&HFFFFFF&"
                      f"\\1c&H201818&\\shad0\\p1}}m 0 0 l {w} 0 {w} {h} 0 {h}{{\\p0}}\n")
         if fill > 1:
