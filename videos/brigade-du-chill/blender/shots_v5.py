@@ -1383,7 +1383,10 @@ SHOTS = {k: v for k, v in globals().items() if k.startswith("v") and k[1:3].isdi
 
 if __name__ == "__main__" and SHOT:
     sc, n = SHOTS[SHOT]()
-    sc.eevee.taa_render_samples = 12
+    sc.eevee.taa_render_samples = 8
+    sc.eevee.use_soft_shadows = False
+    sc.eevee.use_gtao = False
+    sc.eevee.shadow_cascade_size = '1024'
     L.setup_render(sc, W, H, n, OUT)
     if STILL:
         sc.frame_set(STILL)
