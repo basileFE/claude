@@ -46,6 +46,27 @@ script validé ──► VO (TTS, timings mot à mot) ──► découpage plan 
 
 Par défaut proposer **A** et demander à l'utilisateur.
 
+### Option A — recette testée (Blender 4.0, conteneur Linux sans GPU)
+
+1. `apt-get install -y blender libegl1 libgl1-mesa-dri libegl-mesa0` (+ `xvfb` déjà présent).
+   Eevee a besoin d'un contexte OpenGL : toujours lancer via
+   `xvfb-run -a -s "-screen 0 1280x1024x24" blender -b -P shots.py -- PLAN DOSSIER [image_test]`.
+   Cycles n'est pas utilisable (build sans OpenImageDenoise).
+2. Structure d'un projet : `videos/<projet>/blender/{lib.py, faces.py, faces/, shots.py, render_all.sh}`
+   — `scripts/blender_lib.py` et `scripts/faces.py` de ce skill sont les modèles (copier `blender_lib.py`
+   en `lib.py`).
+3. `faces.py` dessine les visages (PNG transparents) avec PIL : un plan par expression devant la tête,
+   on bascule avec `Char.set_face(nom, frame)` (keyframes `hide_render` constantes).
+4. `Char(...)` = personnage en blocs avec pivots (hanches, épaules, tête) et animations procédurales :
+   `idle`, `chill`, `dance(bpm)`, `stress(k)`, `walk(start, end)`, `pose(...)`.
+5. Toujours rendre d'abord **une image fixe par plan** (`image_test`) et la regarder avant l'animation.
+6. Vitesse mesurée (4 CPU, llvmpipe) : ~5 s/image en 720×1280, 16 échantillons TAA, rue complète ;
+   ~2–3 s/image en intérieur. On rend en 720×1280 puis on agrandit en 1080×1920 (lanczos) au montage.
+7. Piège rencontré : parenter des objets juste après leur création → utiliser `world()` (calcul
+   récursif de la matrice monde) et non `matrix_world`, qui n'est pas encore à jour.
+8. Montage : `assemble_*.py` (plans → mp4 par plan → concat ; audio `adelay`+`amix`+`loudnorm` ;
+   ASS sous-titres + overlays dessinés en `\p1`, ex. jauge « stressomètre » régénérée tous les 0,1 s).
+
 ## 4. Montage / export (ffmpeg)
 
 1. Concaténer les plans (`concat` demuxer) selon le découpage calé sur les timings VO.

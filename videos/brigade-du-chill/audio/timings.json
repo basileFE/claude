@@ -1,0 +1,1353 @@
+{
+"narr_A": [
+{
+"w": "Dans",
+"start": 0.08,
+"end": 0.24
+},
+{
+"w": "cette",
+"start": 0.32,
+"end": 0.48
+},
+{
+"w": "ville,",
+"start": 0.56,
+"end": 0.96
+},
+{
+"w": "stresser",
+"start": 1.12,
+"end": 1.68
+},
+{
+"w": "est",
+"start": 1.8,
+"end": 1.92
+},
+{
+"w": "interdit.",
+"start": 2.0,
+"end": 2.6
+},
+{
+"w": "Interdit.",
+"start": 3.12,
+"end": 4.04
+},
+{
+"w": "Le",
+"start": 4.32,
+"end": 4.4
+},
+{
+"w": "boulanger,",
+"start": 4.48,
+"end": 5.12
+},
+{
+"w": "four",
+"start": 5.2,
+"end": 5.36
+},
+{
+"w": "en",
+"start": 5.44,
+"end": 5.52
+},
+{
+"w": "feu ?",
+"start": 5.56,
+"end": 6.04
+},
+{
+"w": "Chill.",
+"start": 6.08,
+"end": 6.84
+},
+{
+"w": "Le",
+"start": 7.04,
+"end": 7.12
+},
+{
+"w": "pilote,",
+"start": 7.2,
+"end": 7.76
+},
+{
+"w": "moteur",
+"start": 7.8,
+"end": 8.08
+},
+{
+"w": "en",
+"start": 8.12,
+"end": 8.16
+},
+{
+"w": "panne ?",
+"start": 8.24,
+"end": 8.84
+},
+{
+"w": "Chill.",
+"start": 8.88,
+"end": 9.68
+},
+{
+"w": "L'élève,",
+"start": 9.92,
+"end": 10.48
+},
+{
+"w": "le",
+"start": 10.52,
+"end": 10.56
+},
+{
+"w": "jour",
+"start": 10.64,
+"end": 10.8
+},
+{
+"w": "du",
+"start": 10.84,
+"end": 10.88
+},
+{
+"w": "bac ?",
+"start": 11.04,
+"end": 11.56
+},
+{
+"w": "Chill.",
+"start": 11.6,
+"end": 12.36
+},
+{
+"w": "Même",
+"start": 12.56,
+"end": 12.8
+},
+{
+"w": "mamie,",
+"start": 12.84,
+"end": 13.36
+},
+{
+"w": "au",
+"start": 13.4,
+"end": 13.44
+},
+{
+"w": "loto.",
+"start": 13.52,
+"end": 14.24
+},
+{
+"w": "Même",
+"start": 14.28,
+"end": 14.4
+},
+{
+"w": "le",
+"start": 14.48,
+"end": 14.56
+},
+{
+"w": "chien,",
+"start": 14.64,
+"end": 15.04
+},
+{
+"w": "chez",
+"start": 15.12,
+"end": 15.2
+},
+{
+"w": "le",
+"start": 15.24,
+"end": 15.28
+},
+{
+"w": "véto.",
+"start": 15.36,
+"end": 16.0
+},
+{
+"w": "Parce",
+"start": 16.142,
+"end": 16.24
+},
+{
+"w": "qu'au",
+"start": 16.267,
+"end": 16.4
+},
+{
+"w": "moindre",
+"start": 16.48,
+"end": 16.88
+},
+{
+"w": "signe",
+"start": 16.96,
+"end": 17.12
+},
+{
+"w": "de",
+"start": 17.16,
+"end": 17.2
+},
+{
+"w": "stress…",
+"start": 17.28,
+"end": 18.08
+},
+{
+"w": "la",
+"start": 18.16,
+"end": 18.24
+},
+{
+"w": "Brigade",
+"start": 18.32,
+"end": 18.72
+},
+{
+"w": "du",
+"start": 18.76,
+"end": 18.8
+},
+{
+"w": "Chill",
+"start": 18.96,
+"end": 19.2
+},
+{
+"w": "débarque.",
+"start": 19.28,
+"end": 19.867
+},
+{
+"w": "Transat.",
+"start": 20.48,
+"end": 21.2
+},
+{
+"w": "Smoothie.",
+"start": 21.36,
+"end": 22.0
+},
+{
+"w": "Ukulélé.",
+"start": 22.16,
+"end": 22.8
+},
+{
+"w": "Trois",
+"start": 23.248,
+"end": 23.36
+},
+{
+"w": "interventions…",
+"start": 23.44,
+"end": 24.4
+},
+{
+"w": "et",
+"start": 24.44,
+"end": 24.48
+},
+{
+"w": "c'est",
+"start": 24.56,
+"end": 24.64
+},
+{
+"w": "le",
+"start": 24.68,
+"end": 24.72
+},
+{
+"w": "Camp",
+"start": 24.8,
+"end": 24.96
+},
+{
+"w": "Zen.",
+"start": 25.12,
+"end": 25.68
+},
+{
+"w": "Un",
+"start": 25.72,
+"end": 25.76
+},
+{
+"w": "mois",
+"start": 25.84,
+"end": 26.0
+},
+{
+"w": "de",
+"start": 26.04,
+"end": 26.08
+},
+{
+"w": "yoga.",
+"start": 26.12,
+"end": 26.8
+},
+{
+"w": "Sans",
+"start": 26.88,
+"end": 26.96
+},
+{
+"w": "téléphone.",
+"start": 27.04,
+"end": 27.68
+},
+{
+"w": "Personne",
+"start": 28.107,
+"end": 28.24
+},
+{
+"w": "n'en",
+"start": 28.28,
+"end": 28.4
+},
+{
+"w": "est",
+"start": 28.48,
+"end": 28.56
+},
+{
+"w": "jamais",
+"start": 28.64,
+"end": 28.8
+},
+{
+"w": "revenu.",
+"start": 28.88,
+"end": 29.28
+},
+{
+"w": "Moi,",
+"start": 29.92,
+"end": 30.24
+},
+{
+"w": "c'est",
+"start": 30.28,
+"end": 30.4
+},
+{
+"w": "Julien.",
+"start": 30.48,
+"end": 30.96
+},
+{
+"w": "Futur",
+"start": 31.12,
+"end": 31.36
+},
+{
+"w": "papa.",
+"start": 31.44,
+"end": 31.88
+},
+{
+"w": "Et",
+"start": 32.272,
+"end": 32.32
+},
+{
+"w": "j'ai",
+"start": 32.4,
+"end": 32.56
+},
+{
+"w": "déjà",
+"start": 32.64,
+"end": 32.96
+},
+{
+"w": "deux",
+"start": 33.0,
+"end": 33.12
+},
+{
+"w": "avertissements.",
+"start": 33.2,
+"end": 34.16
+}
+],
+"narr_C": [
+{
+"w": "Quatre",
+"start": 0.08,
+"end": 0.24
+},
+{
+"w": "kilomètres.",
+"start": 0.4,
+"end": 0.96
+},
+{
+"w": "Ça",
+"start": 1.52,
+"end": 1.6
+},
+{
+"w": "va.",
+"start": 1.72,
+"end": 1.92
+},
+{
+"w": "Puis",
+"start": 2.56,
+"end": 2.72
+},
+{
+"w": "la",
+"start": 2.8,
+"end": 2.88
+},
+{
+"w": "voiture",
+"start": 2.96,
+"end": 3.2
+},
+{
+"w": "n'a",
+"start": 3.24,
+"end": 3.36
+},
+{
+"w": "pas",
+"start": 3.4,
+"end": 3.44
+},
+{
+"w": "démarré.",
+"start": 3.48,
+"end": 4.0
+},
+{
+"w": "Deux",
+"start": 4.64,
+"end": 4.76
+},
+{
+"w": "kilomètres.",
+"start": 4.8,
+"end": 5.44
+},
+{
+"w": "Le",
+"start": 5.92,
+"end": 6.0
+},
+{
+"w": "bus",
+"start": 6.08,
+"end": 6.24
+},
+{
+"w": "de",
+"start": 6.28,
+"end": 6.32
+},
+{
+"w": "nuit.",
+"start": 6.4,
+"end": 6.72
+},
+{
+"w": "Chauffeur",
+"start": 7.12,
+"end": 7.44
+},
+{
+"w": "en",
+"start": 7.52,
+"end": 7.6
+},
+{
+"w": "transat.",
+"start": 7.72,
+"end": 8.36
+},
+{
+"w": "Un",
+"start": 8.64,
+"end": 8.72
+},
+{
+"w": "kilomètre.",
+"start": 8.8,
+"end": 9.36
+},
+{
+"w": "Léa",
+"start": 9.76,
+"end": 10.08
+},
+{
+"w": "a",
+"start": 10.16,
+"end": 10.24
+},
+{
+"w": "hurlé.",
+"start": 10.4,
+"end": 10.96
+},
+{
+"w": "Alors",
+"start": 11.728,
+"end": 11.84
+},
+{
+"w": "Kévin",
+"start": 11.92,
+"end": 12.24
+},
+{
+"w": "a",
+"start": 12.28,
+"end": 12.32
+},
+{
+"w": "sorti",
+"start": 12.4,
+"end": 12.64
+},
+{
+"w": "le",
+"start": 12.68,
+"end": 12.72
+},
+{
+"w": "ukulélé.",
+"start": 12.8,
+"end": 13.387
+},
+{
+"w": "Cent",
+"start": 14.457,
+"end": 14.48
+},
+{
+"w": "mètres.",
+"start": 14.56,
+"end": 15.16
+},
+{
+"w": "Quatre-vingt-dix-neuf",
+"start": 15.44,
+"end": 16.08
+},
+{
+"w": "pour",
+"start": 16.16,
+"end": 16.24
+},
+{
+"w": "cent.",
+"start": 16.32,
+"end": 16.8
+},
+{
+"w": "Presque…",
+"start": 17.04,
+"end": 17.72
+},
+{
+"w": "presque.",
+"start": 18.0,
+"end": 18.52
+},
+{
+"w": "Et",
+"start": 19.187,
+"end": 19.2
+},
+{
+"w": "le",
+"start": 19.28,
+"end": 19.36
+},
+{
+"w": "stressomètre",
+"start": 19.56,
+"end": 20.08
+},
+{
+"w": "de",
+"start": 20.12,
+"end": 20.16
+},
+{
+"w": "Kévin",
+"start": 20.24,
+"end": 20.56
+},
+{
+"w": "a",
+"start": 20.64,
+"end": 20.8
+},
+{
+"w": "explosé.",
+"start": 20.88,
+"end": 21.84
+},
+{
+"w": "Maternité.",
+"start": 22.24,
+"end": 23.16
+},
+{
+"w": "Zéro",
+"start": 23.44,
+"end": 23.6
+},
+{
+"w": "pour",
+"start": 23.68,
+"end": 23.84
+},
+{
+"w": "cent.",
+"start": 23.92,
+"end": 24.32
+},
+{
+"w": "Pile.",
+"start": 24.56,
+"end": 24.92
+},
+{
+"w": "Et",
+"start": 25.66,
+"end": 25.68
+},
+{
+"w": "la",
+"start": 25.72,
+"end": 25.76
+},
+{
+"w": "tête",
+"start": 25.84,
+"end": 26.0
+},
+{
+"w": "de",
+"start": 26.08,
+"end": 26.16
+},
+{
+"w": "Kévin,",
+"start": 26.24,
+"end": 26.72
+},
+{
+"w": "dans",
+"start": 26.8,
+"end": 26.96
+},
+{
+"w": "son",
+"start": 27.04,
+"end": 27.12
+},
+{
+"w": "transat :",
+"start": 27.28,
+"end": 28.04
+},
+{
+"w": "inestimable.",
+"start": 28.08,
+"end": 29.16
+},
+{
+"w": "Trois",
+"start": 29.813,
+"end": 29.92
+},
+{
+"w": "heures",
+"start": 30.0,
+"end": 30.16
+},
+{
+"w": "trente-trois.",
+"start": 30.213,
+"end": 30.84
+},
+{
+"w": "Une",
+"start": 31.04,
+"end": 31.2
+},
+{
+"w": "fille.",
+"start": 31.28,
+"end": 31.92
+},
+{
+"w": "Neuf",
+"start": 32.0,
+"end": 32.24
+},
+{
+"w": "mois",
+"start": 32.32,
+"end": 32.56
+},
+{
+"w": "sans",
+"start": 32.64,
+"end": 32.72
+},
+{
+"w": "stress.",
+"start": 32.96,
+"end": 33.48
+},
+{
+"w": "Et",
+"start": 33.824,
+"end": 33.84
+},
+{
+"w": "le",
+"start": 33.92,
+"end": 34.0
+},
+{
+"w": "pire",
+"start": 34.12,
+"end": 34.24
+},
+{
+"w": "dans",
+"start": 34.267,
+"end": 34.32
+},
+{
+"w": "tout",
+"start": 34.4,
+"end": 34.48
+},
+{
+"w": "ça ?",
+"start": 34.56,
+"end": 35.0
+},
+{
+"w": "Maintenant…",
+"start": 35.36,
+"end": 36.24
+},
+{
+"w": "j'ai",
+"start": 36.64,
+"end": 36.72
+},
+{
+"w": "un",
+"start": 36.8,
+"end": 36.84
+},
+{
+"w": "bébé.",
+"start": 36.88,
+"end": 37.52
+}
+],
+"chant": [
+{
+"w": "Chill",
+"start": 0.08,
+"end": 0.4
+},
+{
+"w": "chill…",
+"start": 0.56,
+"end": 1.4
+},
+{
+"w": "just",
+"start": 1.52,
+"end": 1.76
+},
+{
+"w": "vibing…",
+"start": 1.8,
+"end": 2.6
+},
+{
+"w": "chill",
+"start": 2.88,
+"end": 3.2
+},
+{
+"w": "chill…",
+"start": 3.28,
+"end": 4.04
+},
+{
+"w": "just",
+"start": 4.08,
+"end": 4.32
+},
+{
+"w": "vibing…",
+"start": 4.4,
+"end": 5.2
+}
+],
+"docteur": [
+{
+"w": "Félicitations…",
+"start": 0.16,
+"end": 1.28
+},
+{
+"w": "c'est",
+"start": 1.6,
+"end": 1.68
+},
+{
+"w": "des",
+"start": 1.76,
+"end": 1.84
+},
+{
+"w": "jumeaux.",
+"start": 1.92,
+"end": 2.28
+},
+{
+"w": "Non,",
+"start": 3.48,
+"end": 3.68
+},
+{
+"w": "je",
+"start": 4.0,
+"end": 4.08
+},
+{
+"w": "rigole.",
+"start": 4.2,
+"end": 4.88
+}
+],
+"narr_B": [
+{
+"w": "Mon",
+"start": 0.08,
+"end": 0.24
+},
+{
+"w": "premier",
+"start": 0.32,
+"end": 0.72
+},
+{
+"w": "rendez-vous",
+"start": 0.8,
+"end": 1.2
+},
+{
+"w": "avec",
+"start": 1.32,
+"end": 1.44
+},
+{
+"w": "Léa.",
+"start": 1.48,
+"end": 1.88
+},
+{
+"w": "Ma",
+"start": 2.64,
+"end": 2.72
+},
+{
+"w": "demande",
+"start": 2.8,
+"end": 3.067
+},
+{
+"w": "en",
+"start": 3.093,
+"end": 3.12
+},
+{
+"w": "mariage.",
+"start": 3.2,
+"end": 3.92
+},
+{
+"w": "La",
+"start": 4.16,
+"end": 4.24
+},
+{
+"w": "bague…",
+"start": 4.32,
+"end": 4.96
+},
+{
+"w": "dans",
+"start": 5.2,
+"end": 5.28
+},
+{
+"w": "l'égout.",
+"start": 5.32,
+"end": 6.04
+},
+{
+"w": "L'échographie.",
+"start": 6.384,
+"end": 7.12
+},
+{
+"w": "J'ai",
+"start": 8.24,
+"end": 8.4
+},
+{
+"w": "tenu.",
+"start": 8.44,
+"end": 8.8
+},
+{
+"w": "De",
+"start": 9.28,
+"end": 9.36
+},
+{
+"w": "justesse.",
+"start": 9.44,
+"end": 10.027
+},
+{
+"w": "Alors",
+"start": 10.64,
+"end": 10.88
+},
+{
+"w": "j'ai",
+"start": 10.96,
+"end": 11.12
+},
+{
+"w": "fait",
+"start": 11.16,
+"end": 11.2
+},
+{
+"w": "un",
+"start": 11.28,
+"end": 11.36
+},
+{
+"w": "plan.",
+"start": 11.48,
+"end": 11.68
+},
+{
+"w": "Neuf",
+"start": 12.0,
+"end": 12.16
+},
+{
+"w": "mois.",
+"start": 12.24,
+"end": 12.48
+},
+{
+"w": "Zéro",
+"start": 12.8,
+"end": 12.96
+},
+{
+"w": "stress.",
+"start": 13.04,
+"end": 13.52
+},
+{
+"w": "Chaque",
+"start": 13.76,
+"end": 13.92
+},
+{
+"w": "matin,",
+"start": 14.0,
+"end": 14.44
+},
+{
+"w": "méditation.",
+"start": 14.56,
+"end": 15.32
+},
+{
+"w": "Chaque",
+"start": 15.44,
+"end": 15.6
+},
+{
+"w": "soir,",
+"start": 15.68,
+"end": 16.16
+},
+{
+"w": "tisane.",
+"start": 16.2,
+"end": 16.84
+},
+{
+"w": "Mois",
+"start": 17.04,
+"end": 17.28
+},
+{
+"w": "un :",
+"start": 17.36,
+"end": 17.867
+},
+{
+"w": "quatre-vingts",
+"start": 17.893,
+"end": 18.2
+},
+{
+"w": "pour",
+"start": 18.24,
+"end": 18.32
+},
+{
+"w": "cent.",
+"start": 18.4,
+"end": 18.88
+},
+{
+"w": "Mois",
+"start": 18.92,
+"end": 19.04
+},
+{
+"w": "cinq :",
+"start": 19.12,
+"end": 19.867
+},
+{
+"w": "quarante.",
+"start": 19.893,
+"end": 20.56
+},
+{
+"w": "Mois",
+"start": 20.6,
+"end": 20.72
+},
+{
+"w": "huit :",
+"start": 20.8,
+"end": 21.413
+},
+{
+"w": "trois.",
+"start": 21.467,
+"end": 22.0
+},
+{
+"w": "Mois",
+"start": 22.04,
+"end": 22.16
+},
+{
+"w": "neuf,",
+"start": 22.24,
+"end": 22.72
+},
+{
+"w": "en",
+"start": 22.76,
+"end": 22.8
+},
+{
+"w": "pleine",
+"start": 22.88,
+"end": 23.04
+},
+{
+"w": "nuit :",
+"start": 23.12,
+"end": 23.787
+},
+{
+"w": "zéro.",
+"start": 23.813,
+"end": 24.48
+},
+{
+"w": "Pile.",
+"start": 24.52,
+"end": 25.08
+},
+{
+"w": "Mais",
+"start": 25.616,
+"end": 25.68
+},
+{
+"w": "personne",
+"start": 25.84,
+"end": 26.24
+},
+{
+"w": "n'a",
+"start": 26.293,
+"end": 26.4
+},
+{
+"w": "vu.",
+"start": 26.52,
+"end": 26.72
+},
+{
+"w": "Léa",
+"start": 27.12,
+"end": 27.28
+},
+{
+"w": "dormait.",
+"start": 27.36,
+"end": 27.76
+},
+{
+"w": "Jour",
+"start": 28.32,
+"end": 28.48
+},
+{
+"w": "J.",
+"start": 28.56,
+"end": 28.8
+},
+{
+"w": "Trois",
+"start": 29.12,
+"end": 29.28
+},
+{
+"w": "heures",
+"start": 29.36,
+"end": 29.44
+},
+{
+"w": "du",
+"start": 29.48,
+"end": 29.52
+},
+{
+"w": "matin.",
+"start": 29.6,
+"end": 29.92
+},
+{
+"w": "Et",
+"start": 30.32,
+"end": 30.4
+},
+{
+"w": "dans",
+"start": 30.48,
+"end": 30.56
+},
+{
+"w": "la",
+"start": 30.64,
+"end": 30.72
+},
+{
+"w": "rue,",
+"start": 30.8,
+"end": 31.28
+},
+{
+"w": "devinez",
+"start": 31.4,
+"end": 31.76
+},
+{
+"w": "qui",
+"start": 31.84,
+"end": 31.92
+},
+{
+"w": "patrouille ?",
+"start": 32.0,
+"end": 32.8
+},
+{
+"w": "Capitaine",
+"start": 32.88,
+"end": 33.36
+},
+{
+"w": "Kévin.",
+"start": 33.44,
+"end": 34.24
+},
+{
+"w": "Il",
+"start": 34.28,
+"end": 34.32
+},
+{
+"w": "n'a",
+"start": 34.4,
+"end": 34.64
+},
+{
+"w": "jamais",
+"start": 34.72,
+"end": 35.04
+},
+{
+"w": "raté",
+"start": 35.16,
+"end": 35.36
+},
+{
+"w": "un",
+"start": 35.4,
+"end": 35.44
+},
+{
+"w": "stressé.",
+"start": 35.6,
+"end": 36.16
+}
+],
+"kevin_bonsoir": [
+{
+"w": "Bonsoir",
+"start": 0.16,
+"end": 0.48
+},
+{
+"w": "Julien.",
+"start": 0.56,
+"end": 1.0
+},
+{
+"w": "On",
+"start": 1.88,
+"end": 1.92
+},
+{
+"w": "est",
+"start": 2.0,
+"end": 2.08
+},
+{
+"w": "chill ?",
+"start": 2.12,
+"end": 2.72
+}
+],
+"kevin_quoi": [
+{
+"w": "Quoi ?!",
+"start": 0.08,
+"end": 0.453
+},
+{
+"w": "Mais",
+"start": 0.987,
+"end": 1.04
+},
+{
+"w": "c'est",
+"start": 1.12,
+"end": 1.28
+},
+{
+"w": "MOI",
+"start": 1.32,
+"end": 1.52
+},
+{
+"w": "le",
+"start": 1.6,
+"end": 1.68
+},
+{
+"w": "chill !",
+"start": 1.76,
+"end": 2.48
+}
+],
+"lea": [
+{
+"w": "C'est",
+"start": 0.24,
+"end": 0.48
+},
+{
+"w": "ton",
+"start": 0.56,
+"end": 0.64
+},
+{
+"w": "groupe ?",
+"start": 0.72,
+"end": 1.253
+},
+{
+"w": "Julien…",
+"start": 2.56,
+"end": 3.24
+},
+{
+"w": "c'est",
+"start": 3.52,
+"end": 3.6
+},
+{
+"w": "maintenant.",
+"start": 3.68,
+"end": 4.12
+},
+{
+"w": "JULIEEEN !",
+"start": 5.04,
+"end": 5.813
+},
+{
+"w": "TOI.",
+"start": 6.64,
+"end": 7.12
+},
+{
+"w": "POUSSE-TOI.",
+"start": 7.28,
+"end": 8.08
+}
+]
+}

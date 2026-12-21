@@ -1,0 +1,4 @@
+videos/*/blender/renders/
+videos/*/blender/renders_progress.log
+videos/*/out/tmp/
+__pycache__/
