@@ -24,3 +24,16 @@ videos/*/audio_v6/narr.wav
 videos/*/v6/tl.txt
 videos/*/v6/__pycache__/
 videos/*/blender/__pycache__/
+videos/*/blender/renders_v7/
+videos/*/blender/stills_v7/
+videos/*/out/kit_montage_v7/
+videos/*/out/kit_montage_v7.zip
+videos/*/out/tmp_v7/
+videos/*/out/brigade_du_chill_v7*.mp4
+videos/*/v7/mix.wav
+videos/*/v7/stems/
+videos/*/audio_v7/narr.wav
+videos/*/v7/tl.txt
+videos/*/v7/__pycache__/
+videos/*/blender/__pycache__/
+videos/*/audio_v7/narr.wav
