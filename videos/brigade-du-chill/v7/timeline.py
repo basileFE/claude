@@ -7,7 +7,7 @@ import json
 T_OPEN, T_MAIN = 1.06, 1.16           # début plus posé, puis rythme normal
 A5 = "../audio_v5/"; A7 = "../audio_v7/"; X = "../extraits/"
 NARR = A7 + "narr.wav"
-SEG = json.load(open(A7 + "narr_segments_c.json"))
+SEG = json.load(open(A7 + "narr_segments_r.json"))
 R = (X + "refrain_chill_chill_just_vibin_B_naturel.wav", 0.0, 1.62)
 FX = X + "effet_transition_4.wav"
 
@@ -81,7 +81,7 @@ CUES = [
  ("whistle", W(23, 3)),                 # le rouge qui monte
  ("whistle", W(29, 3)),                 # bébé rouge
  ("whistle", W(30, 1)),                 # rouge tomate
- ("whistle", W(32, 1)),                 # pété une durite
+ ("whistle", W(32, 2)),                 # pété une durite
  ("whistle", W(32, 4)),
  ("fx", W(32, 4, "end") + 0.1),         # avertissement 3
 ]
@@ -120,7 +120,7 @@ MARKS = {
  "w_calendrier": dict(stress=rel("w_calendrier", W(18, 7))),
  "w_brigade_danse": dict(intervient=rel("w_brigade_danse", W(7, 3))),
  "w_julien_calme": dict(respire=rel("w_julien_calme", W(24, 1)), calme=rel("w_julien_calme", W(24, 5))),
- "w_cri": dict(pleure=rel("w_cri", W(28, 6)), rouge=rel("w_cri", W(29, 3)), tomate=rel("w_cri", W(30, 1))),
+ "w_cri": dict(pleure=rel("w_cri", W(28, 6)), rouge=rel("w_cri", W(29, 3)), tomate=rel("w_cri", W(30, 2))),
 }
 
 if __name__ == "__main__":

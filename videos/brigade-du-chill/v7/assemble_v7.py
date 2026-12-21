@@ -27,7 +27,7 @@ END = TL["total"]
 sys.path.insert(0, HERE)
 from timeline import W, P as PT, E as ET  # noqa
 P = {e["id"]: e for e in EV}
-SEG = json.load(open(os.path.join(ROOT, "audio_v7", "narr_segments_c.json"), encoding="utf-8"))
+SEG = json.load(open(os.path.join(ROOT, "audio_v7", "narr_segments_r.json"), encoding="utf-8"))
 K7 = json.load(open(os.path.join(ROOT, "audio_v7", "kevin7_words.json"), encoding="utf-8"))
 T5 = json.load(open(os.path.join(ROOT, "audio_v5", "timings.json"), encoding="utf-8"))
 REFRAINS = [e for e in EV if e["id"].startswith("R")]
