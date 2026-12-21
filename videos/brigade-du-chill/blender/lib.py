@@ -457,6 +457,14 @@ def add_hair(ch, style, color, c):
         cyl(n + "_band_y", 0.48, 0.14, (x, y + 0.05, z + 0.43), "#f6c900", verts=20, parent=P)
         sphere(n + "_tam", 0.56, (x, y + 0.2, z + 0.6), "#d62828", parent=P, scale=(1.0, 1.12, 0.62))
         box(n + "_hairback", (0.8, 0.2, 0.4), (x, y + 0.33, z + 0.05), color, bevel=0.05, parent=P)
+        # dreads qui sortent du bonnet (côtés + arrière, le visage reste dégagé)
+        rnd = random.Random(hash(n) % 997)
+        for i in range(13):
+            a = math.radians(-10 + i * 200 / 12)          # de la tempe droite à la tempe gauche par l'arrière
+            dx, dy = 0.47 * math.cos(a), 0.12 + 0.36 * math.sin(a)
+            ln = rnd.uniform(0.6, 0.8)
+            box(n + "_dread", (0.1, 0.1, ln), (x + dx, y + dy, z + 0.22 - ln / 2), color, bevel=0.035, parent=P,
+                rot=(math.radians(-10 * math.sin(a)), math.radians(-12 * math.cos(a)), 0))
     elif style == "chef":
         box(n + "_band", (0.84, 0.8, 0.18), (x, y, z + 0.42), "#ffffff", bevel=0.04, parent=P)
         sphere(n + "_toque", 0.42, (x, y, z + 0.7), "#ffffff", parent=P, scale=(1, 1, 0.75))
