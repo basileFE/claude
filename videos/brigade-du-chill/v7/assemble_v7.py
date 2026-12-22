@@ -166,7 +166,7 @@ def extras():
     for r in REFRAINS:
         s += refrain_tag(r["at"], r["at"] + r["dur"])
     s += word_tag(a("G") + 0.3, e_("G"), "FACILE\\NÀ GRASP", y=300)
-    s += word_tag(a("L"), e_("L") + 0.15, "LITERALLY")
+    pass  # literally retiré
     s += word_tag(a("K2"), e_("K2") + 0.5, "#RELAXMAN", fs=120)
     s += ev(W(7, 3), a("R1"), f"{{\\an5\\pos(540,560)\\fnPoppins Black\\fs130\\bord10\\shad4\\1c&H1A7AFF&\\3c&H{DARK}&"
                               f"\\fscx150\\fscy150\\t(0,120,\\fscx100\\fscy100)}}BRIGADE\\NDU CHILL", 7)

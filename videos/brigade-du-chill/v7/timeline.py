@@ -30,7 +30,6 @@ SEQ = [
  S(14, 0.2),
  S(15, 1.0),                                    # pause après l'avertissement 2
  S(16, 0.3),
- ("L", "sfx", X + "literally.wav", 0.0, 0.91, 0.05),
  S(17, 0.25), S(18, 0.3),
  S(19, 0.45),
  ("LE1", "vo", A5 + "lea.mp3", 0.14, 1.76, 0.25, T_MAIN),
@@ -71,19 +70,8 @@ def P(i): return pos[i]["at"]
 def E(i): return pos[i]["at"] + pos[i]["dur"]
 
 CUES = [
- ("whistle", W(5, 5)),                  # « stresser… »
- ("whistle", W(12, 19)),                # l'égout
- ("fx", W(12, 19, "end") + 0.15),       # bruit strident : avertissement 1
- ("whistle", W(14, 5)),                 # crac
- ("fx", W(14, 7, "end") + 0.15),        # avertissement 2
  ("thud", P("N19") - 0.2),              # Jour J
  ("ding", W(22, 3)),                    # barrières
- ("whistle", W(23, 3)),                 # le rouge qui monte
- ("whistle", W(29, 3)),                 # bébé rouge
- ("whistle", W(30, 1)),                 # rouge tomate
- ("whistle", W(32, 2)),                 # pété une durite
- ("whistle", W(32, 4)),
- ("fx", W(32, 4, "end") + 0.1),         # avertissement 3
 ]
 for k, tt in CUES:
     out.append(dict(id=k, type=k, at=round(tt, 3), dur=0.0))
