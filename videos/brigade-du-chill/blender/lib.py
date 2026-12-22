@@ -509,6 +509,19 @@ def add_hair(ch, style, color, c):
             rot=(0, math.radians(32), 0))
         sphere(n + "_stud", 0.045, (x - 0.41, y + 0.02, z - 0.08), "#eaf6ff", parent=P, emit=0.6, seg=8)
         sphere(n + "_stud", 0.045, (x + 0.41, y + 0.02, z - 0.08), "#eaf6ff", parent=P, emit=0.6, seg=8)
+    elif style == "slick_back":
+        # côtés dégradés courts + dessus gominé plaqué vers l'arrière, avec volume à l'avant
+        fade = "#3a281c"
+        for sgn in (-1, 1):
+            box(n + "_fade", (0.06, 0.62, 0.36), (x + sgn * 0.405, y + 0.08, z + 0.2), fade, bevel=0.02, parent=P)
+        box(n + "_fadeback", (0.8, 0.08, 0.4), (x, y + 0.385, z + 0.2), fade, bevel=0.02, parent=P)
+        box(n + "_top", (0.72, 0.76, 0.16), (x, y + 0.02, z + 0.42), color, bevel=0.05, parent=P)
+        # couches qui partent du front (plus hautes) et filent vers la nuque
+        for i, (dy, h) in enumerate(((-0.3, 0.3), (-0.12, 0.25), (0.06, 0.19), (0.24, 0.13))):
+            box(n + "_slick", (0.7 - 0.03 * i, 0.24, h), (x, y + dy, z + 0.48 + h / 2), color, bevel=0.07,
+                parent=P, rot=(math.radians(-24), 0, 0))
+        sphere(n + "_stud", 0.045, (x - 0.41, y + 0.02, z - 0.08), "#eaf6ff", parent=P, emit=0.6, seg=8)
+        sphere(n + "_stud", 0.045, (x + 0.41, y + 0.02, z - 0.08), "#eaf6ff", parent=P, emit=0.6, seg=8)
     elif style == "waves":
         # cheveux très courts, ondulés (« waves »), ligne nette sur le front
         box(n + "_cap", (0.8, 0.77, 0.1), (x, y + 0.01, z + 0.4), color, bevel=0.04, parent=P)

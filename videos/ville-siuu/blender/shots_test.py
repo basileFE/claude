@@ -28,9 +28,9 @@ def crest(name, loc, parent, scale=1.0):
 
 def ronaldo(loc, rot=0, faces=("rona_grin", "rona_siuu", "rona_wink"), armband=True):
     c = Char("rona", loc, rot_z=0, skin="#c98552", shirt="#c8102e", pants="#1f7a3a",
-             shoes="#ff7a1a", hair="#151010", hair_style="side_swept", faces=faces)
+             shoes="#ff7a1a", hair="#151010", hair_style="slick_back", faces=faces)
     for o in bpy.data.objects:  # gel : cheveux brillants
-        if o.name.startswith(("rona_top", "rona_mesh", "rona_frange")):
+        if o.name.startswith(("rona_top", "rona_slick")):
             m = L.mat("#151010", rough=0.18, name="gel", unique=True); o.data.materials.clear(); o.data.materials.append(m)
     x, y, z = loc
     H = c.hips
@@ -143,7 +143,7 @@ def mairie_set():
     # statue dorée en pose SIUUU sur un socle
     box("socle", (1.6, 1.6, 1.4), (-1.9, 5.2, 0.7), "#d8cbb5", bevel=0.05)
     st = Char("statue", (-1.9, 5.2, 1.4), rot_z=15, skin=GOLD, shirt=GOLD, pants=GOLD, shoes=GOLD,
-              hair=GOLD, hair_style="side_swept", faces=("rona_siuu",))
+              hair=GOLD, hair_style="slick_back", faces=("rona_siuu",))
     st.pose(1, arms=(28, 28), arms_side=(-38, -38), hips_z=-0.12)
     for leg, a in ((st.legL, 22), (st.legR, -22)):
         leg.rotation_euler = (0, math.radians(a), 0); leg.keyframe_insert("rotation_euler", frame=1)
