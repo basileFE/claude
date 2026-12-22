@@ -37,3 +37,15 @@ videos/*/v7/tl.txt
 videos/*/v7/__pycache__/
 videos/*/blender/__pycache__/
 videos/*/audio_v7/narr.wav
+videos/*/blender/renders_v8/
+videos/*/blender/stills_v8/
+videos/*/out/kit_montage_v8/
+videos/*/out/kit_montage_v8.zip
+videos/*/out/tmp_v8/
+videos/*/out/brigade_du_chill_v8*.mp4
+videos/*/v8/mix.wav
+videos/*/v8/stems/
+videos/*/audio_v8/narr.wav
+videos/*/v8/tl.txt
+videos/*/v8/__pycache__/
+videos/*/audio_v8/narr8.wav
