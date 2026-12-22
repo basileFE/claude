@@ -73,6 +73,11 @@ def mouth(d, kind, y=350):
         d.ellipse([c - 55, y - 50, c + 55, y + 70], fill=INK)
         d.chord([c - 35, y + 20, c + 35, y + 66], 0, 180, fill=(240, 90, 110, 255))
         d.rectangle([c - 40, y - 46, c + 40, y - 32], fill=WHITE)
+    elif kind == "bark":  # bouche grande ouverte, langue
+        d.chord([c - 85, y - 55, c + 85, y + 85], 0, 180, fill=INK)
+        d.rectangle([c - 85, y - 55, c + 85, y + 15], fill=INK)
+        d.rectangle([c - 62, y - 50, c + 62, y - 34], fill=WHITE)
+        d.ellipse([c - 40, y + 20, c + 40, y + 80], fill=(240, 90, 110, 255))
     elif kind == "o":
         d.ellipse([c - 30, y - 30, c + 30, y + 40], fill=INK)
     elif kind == "flat":
@@ -108,6 +113,13 @@ def extras(d, opts):
         x, y = c + 70, 330
         d.polygon([(x, y - 34), (x + 9, y - 9), (x + 34, y), (x + 9, y + 9), (x, y + 34), (x - 9, y + 9),
                    (x - 34, y), (x - 9, y - 9)], fill=WHITE, outline=INK)
+    if "thin_mustache" in opts:
+        d.line([c - 55, 300, c + 55, 300], fill=(20, 12, 8, 200), width=9)
+    if "goatee" in opts:
+        d.polygon([(c - 26, 478), (c + 26, 478), (c + 12, 505), (c - 12, 505)], fill=(20, 12, 8, 210))
+    if "hype_brows" in opts:
+        for x, sgn in ((c - 95, 1), (c + 95, -1)):
+            d.line([x - 40 * sgn, 140, x + 36 * sgn, 118], fill=INK, width=14)
     if "sweat" in opts:
         x, y = c + 190, 110
         d.polygon([(x, y - 45), (x - 26, y + 5), (x + 26, y + 5)], fill=SWEAT)
@@ -134,6 +146,8 @@ EXPR = {
     "grin": ("dots", None, "grin"),
     "siuu": ("squeeze", None, "shout"),
     "wink_grin": ("happy", None, "grin"),
+    "hype": ("wide", None, "bark"),
+    "bark": ("squeeze", None, "bark"),
 }
 
 
@@ -201,6 +215,11 @@ if __name__ == "__main__":
         "rona_wink": ("wink_grin", ["confident", "stubble", "sparkle"]),
         "rona_siuu": ("siuu", ["stubble"]),
         "rona_cool": ("grin", ["sunglasses", "stubble"]),
+        # IShowSpeed (caricature) : énorme énergie, moustache fine
+        "speed_grin": ("grin", ["thin_mustache", "hype_brows", "goatee"]),
+        "speed_hype": ("hype", ["thin_mustache", "hype_brows", "goatee"]),
+        "speed_bark": ("bark", ["thin_mustache", "goatee"]),
+        "speed_shock": ("shock", ["thin_mustache", "goatee"]),
     }
     for name, (e, o) in presets.items():
         make_face(e, o, os.path.join(out, name + ".png"))

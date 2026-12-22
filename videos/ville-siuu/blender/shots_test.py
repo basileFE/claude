@@ -53,6 +53,26 @@ def ronaldo(loc, rot=0, faces=("rona_grin", "rona_siuu", "rona_wink"), armband=T
     return c
 
 
+def speed(loc, rot=0, faces=("speed_grin", "speed_hype", "speed_bark", "speed_shock")):
+    """Caricature de IShowSpeed : peau brun foncé, cheveux très courts ondulés, fine moustache,
+    maillot rouge n°7 de fan (sans logo), short noir, baskets blanches."""
+    c = Char("speed", loc, rot_z=0, skin="#5b3a29", shirt="#c8102e", pants="#1b1b1f",
+             shoes="#f4f4f4", hair="#121212", hair_style="waves", faces=faces)
+    x, y, z = loc; H = c.hips
+    text("speed_7b", "7", (x, y + 0.275, z + 1.3), size=0.55, color="#ffffff", parent=H,
+         rot=(math.radians(90), 0, math.radians(180)))
+    text("speed_7f", "7", (x + 0.22, y - 0.275, z + 1.38), size=0.28, color="#ffffff", parent=H)
+    box("speed_col", (0.5, 0.05, 0.08), (x, y - 0.255, z + 1.62), "#ffffff", bevel=0.01, parent=H)
+    for i in range(13):  # fine chaîne argentée
+        a = math.radians(-60 + i * 10)
+        sphere("speed_chain", 0.016, (x + 0.2 * math.sin(a), y - 0.272, z + 1.6 - 0.2 * math.cos(a) + 0.05),
+               "#b9c2cc", parent=H, seg=6)
+    sphere("speed_pend", 0.035, (x, y - 0.275, z + 1.43), "#b9c2cc", parent=H, seg=8)
+    c.root.scale = (0.86, 0.86, 1.08)   # silhouette fine et grande
+    c.root.rotation_euler[2] = math.radians(rot)
+    return c
+
+
 def dribble(c, f0, f1, start, end, ball_obj):
     """Marche en poussant le ballon devant ses pieds (le ballon roule)."""
     c.walk(f0, f1, start, end)
@@ -171,6 +191,26 @@ def shot_balade(n):
     return n
 
 
+def shot_duo(n):
+    """Speed et Ronaldo côte à côte devant la mairie."""
+    mairie_set()
+    r = ronaldo((0.9, 2.6, 0.1), rot=-10)
+    sp = speed((-0.9, 2.4, 0.1), rot=10)
+    sp.set_face("speed_hype", 1)
+    sp.pose(1, arms=(-150, -150), arms_side=(20, 20))
+    camera((0, -3.6, 2.2), (0, 2.5, 1.7), lens=32)
+    return n
+
+
+def shot_speed_bark(n):
+    mairie_set()
+    sp = speed((0, 2.4, 0.1), rot=0)
+    sp.set_face("speed_bark", 1)
+    sp.pose(1, arms=(-40, -40), arms_side=(-30, -30), head=(-12, 0, 0), hips_rot=(8, 0, 0))
+    camera((0.4, -0.2, 2.3), (0, 2.4, 2.0), lens=40)
+    return n
+
+
 def shot_dos(n):
     """De dos : numéro 7."""
     mairie_set()
@@ -181,10 +221,10 @@ def shot_dos(n):
 
 sc = L.reset(sky="#a9d8ff")
 L.sun(2.6)
-n = {"maire": 84, "portrait": 10, "dos": 10, "balade": 72}[SHOT]
+n = {"maire": 84, "portrait": 10, "dos": 10, "balade": 72, "duo": 10, "bark": 10}[SHOT]
 L.setup_render(sc, 720, 1280, frames=n, out=OUT)
 sc.render.fps = 24
-{"maire": shot_maire, "portrait": shot_portrait, "dos": shot_dos, "balade": shot_balade}[SHOT](n)
+{"maire": shot_maire, "portrait": shot_portrait, "dos": shot_dos, "balade": shot_balade, "duo": shot_duo, "bark": shot_speed_bark}[SHOT](n)
 if STILL:
     sc.frame_set(STILL); sc.render.filepath = os.path.join(OUT, f"{SHOT}_{STILL}.png")
     bpy.ops.render.render(write_still=True)

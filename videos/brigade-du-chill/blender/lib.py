@@ -509,6 +509,19 @@ def add_hair(ch, style, color, c):
             rot=(0, math.radians(32), 0))
         sphere(n + "_stud", 0.045, (x - 0.41, y + 0.02, z - 0.08), "#eaf6ff", parent=P, emit=0.6, seg=8)
         sphere(n + "_stud", 0.045, (x + 0.41, y + 0.02, z - 0.08), "#eaf6ff", parent=P, emit=0.6, seg=8)
+    elif style == "waves":
+        # cheveux très courts, ondulés (« waves »), ligne nette sur le front
+        box(n + "_cap", (0.8, 0.77, 0.1), (x, y + 0.01, z + 0.4), color, bevel=0.04, parent=P)
+        box(n + "_back", (0.8, 0.08, 0.42), (x, y + 0.38, z + 0.2), color, bevel=0.03, parent=P)
+        for sgn in (-1, 1):
+            box(n + "_side", (0.05, 0.6, 0.3), (x + sgn * 0.4, y + 0.08, z + 0.24), color, bevel=0.02, parent=P)
+        box(n + "_line", (0.66, 0.05, 0.06), (x, y - 0.37, z + 0.36), color, bevel=0.01, parent=P)
+        # raie rasée sur le côté gauche (trait de tondeuse)
+        box(n + "_part", (0.035, 0.5, 0.02), (x - 0.22, y - 0.02, z + 0.456), "#5b3a29", parent=P,
+            rot=(0, 0, math.radians(8)))
+        for i in range(4):  # ondulations
+            box(n + "_wave", (0.7 - 0.06 * i, 0.06, 0.03), (x, y - 0.25 + i * 0.17, z + 0.46), "#2b2b2b",
+                bevel=0.01, parent=P)
     elif style == "chef":
         box(n + "_band", (0.84, 0.8, 0.18), (x, y, z + 0.42), "#ffffff", bevel=0.04, parent=P)
         sphere(n + "_toque", 0.42, (x, y, z + 0.7), "#ffffff", parent=P, scale=(1, 1, 0.75))
