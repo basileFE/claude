@@ -1,0 +1,157 @@
+"""Génère les textures de visage (PNG transparents 512x512) avec PIL.
+
+Usage : python3 faces.py OUT_DIR
+Une texture = expression (+ options : lunettes rondes, lunettes noires, moustache).
+"""
+import os, sys
+from PIL import Image, ImageDraw
+
+S = 512
+INK = (25, 22, 30, 255)
+BLUSH = (255, 120, 140, 150)
+SWEAT = (90, 180, 255, 255)
+WHITE = (255, 255, 255, 255)
+
+
+def eyes_dots(d, y=220, dx=95, r=26):
+    for x in (S // 2 - dx, S // 2 + dx):
+        d.ellipse([x - r, y - r * 1.2, x + r, y + r * 1.2], fill=INK)
+        d.ellipse([x - r * 0.25 + 6, y - r * 0.8, x + r * 0.35 + 6, y - r * 0.1], fill=WHITE)
+
+
+def eyes_closed_happy(d, y=225, dx=95):
+    for x in (S // 2 - dx, S // 2 + dx):
+        d.arc([x - 34, y - 20, x + 34, y + 36], 200, 340, fill=INK, width=14)
+
+
+def eyes_squeeze(d, y=220, dx=95):  # >  <
+    for x, s in ((S // 2 - dx, 1), (S // 2 + dx, -1)):
+        d.line([x - 30 * s, y - 28, x + 28 * s, y], fill=INK, width=14)
+        d.line([x + 28 * s, y, x - 30 * s, y + 28], fill=INK, width=14)
+
+
+def eyes_wide(d, y=215, dx=95):
+    for x in (S // 2 - dx, S // 2 + dx):
+        d.ellipse([x - 40, y - 44, x + 40, y + 44], fill=WHITE, outline=INK, width=10)
+        d.ellipse([x - 15, y - 15, x + 15, y + 15], fill=INK)
+
+
+def brows(d, kind, y=150, dx=95):
+    for x, s in ((S // 2 - dx, 1), (S // 2 + dx, -1)):
+        if kind == "angry":
+            d.line([x - 40 * s, y - 10, x + 35 * s, y + 18], fill=INK, width=14)
+        elif kind == "worried":
+            d.line([x - 40 * s, y + 15, x + 35 * s, y - 10], fill=INK, width=12)
+        elif kind == "flat":
+            d.line([x - 38, y, x + 38, y], fill=INK, width=12)
+
+
+def mouth(d, kind, y=350):
+    c = S // 2
+    if kind == "smile":
+        d.arc([c - 70, y - 60, c + 70, y + 30], 20, 160, fill=INK, width=14)
+    elif kind == "open":
+        d.chord([c - 70, y - 40, c + 70, y + 60], 0, 180, fill=INK)
+        d.chord([c - 40, y + 15, c + 40, y + 58], 0, 180, fill=(240, 90, 110, 255))
+    elif kind == "smirk":
+        d.arc([c - 40, y - 50, c + 80, y + 20], 20, 150, fill=INK, width=13)
+    elif kind == "wavy":
+        pts = [(c - 70 + i * 14, y + (12 if i % 2 else -12)) for i in range(11)]
+        d.line(pts, fill=INK, width=12, joint="curve")
+    elif kind == "teeth":
+        d.rounded_rectangle([c - 80, y - 30, c + 80, y + 35], 14, fill=WHITE, outline=INK, width=10)
+        for i in range(1, 4):
+            d.line([c - 80 + i * 40, y - 30, c - 80 + i * 40, y + 35], fill=INK, width=6)
+        d.line([c - 80, y + 2, c + 80, y + 2], fill=INK, width=6)
+    elif kind == "o":
+        d.ellipse([c - 30, y - 30, c + 30, y + 40], fill=INK)
+    elif kind == "flat":
+        d.line([c - 50, y, c + 50, y], fill=INK, width=12)
+    elif kind == "frown":
+        d.arc([c - 60, y, c + 60, y + 80], 200, 340, fill=INK, width=13)
+
+
+def extras(d, opts):
+    c = S // 2
+    if "blush" in opts:
+        for x in (c - 150, c + 150):
+            d.ellipse([x - 40, 270, x + 40, 305], fill=BLUSH)
+    if "round_glasses" in opts:
+        for x in (c - 95, c + 95):
+            d.ellipse([x - 62, 158, x + 62, 282], outline=INK, width=12)
+        d.line([c - 33, 215, c + 33, 215], fill=INK, width=10)
+    if "sunglasses" in opts:
+        d.rounded_rectangle([c - 175, 170, c - 15, 265], 22, fill=INK)
+        d.rounded_rectangle([c + 15, 170, c + 175, 265], 22, fill=INK)
+        d.rectangle([c - 20, 190, c + 20, 205], fill=INK)
+        d.line([c - 150, 190, c - 110, 190], fill=(255, 255, 255, 140), width=8)
+        d.line([c + 40, 190, c + 80, 190], fill=(255, 255, 255, 140), width=8)
+    if "mustache" in opts:
+        d.chord([c - 70, 285, c + 70, 345], 180, 360, fill=(90, 55, 30, 255))
+    if "sweat" in opts:
+        x, y = c + 190, 110
+        d.polygon([(x, y - 45), (x - 26, y + 5), (x + 26, y + 5)], fill=SWEAT)
+        d.ellipse([x - 27, y - 22, x + 27, y + 32], fill=SWEAT)
+    if "red_eyes" in opts:
+        for x in (c - 95, c + 95):
+            d.ellipse([x - 45, 175, x + 45, 265], fill=(255, 40, 60, 255))
+
+
+EXPR = {
+    "neutral": ("dots", None, "flat"),
+    "smile": ("dots", None, "smile"),
+    "happy": ("happy", None, "open"),
+    "stress": ("wide", "worried", "wavy"),
+    "effort": ("squeeze", "angry", "teeth"),
+    "shock": ("wide", "worried", "o"),
+    "cool": ("none", None, "smirk"),
+    "angry": ("dots", "angry", "frown"),
+    "sleep": ("happy", None, "flat"),
+}
+
+
+def make_face(expr, opts=(), path=None):
+    img = Image.new("RGBA", (S, S), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    eyes, br, mo = EXPR[expr]
+    if "sunglasses" in opts:
+        eyes = "none"
+    {"dots": eyes_dots, "happy": eyes_closed_happy, "squeeze": eyes_squeeze,
+     "wide": eyes_wide, "none": lambda d: None}[eyes](d)
+    if br:
+        brows(d, br)
+    mouth(d, mo)
+    extras(d, opts)
+    if path:
+        img.save(path)
+    return img
+
+
+if __name__ == "__main__":
+    out = sys.argv[1]
+    os.makedirs(out, exist_ok=True)
+    presets = {
+        # Julien : lunettes rondes
+        "julien_neutral": ("neutral", ["round_glasses"]),
+        "julien_smile": ("smile", ["round_glasses", "blush"]),
+        "julien_stress": ("stress", ["round_glasses", "sweat"]),
+        "julien_effort": ("effort", ["round_glasses", "sweat"]),
+        "julien_happy": ("happy", ["round_glasses", "blush"]),
+        # Brigade / Kévin : lunettes noires
+        "cool": ("cool", ["sunglasses"]),
+        "cool_happy": ("happy", ["sunglasses", "blush"]),
+        "kevin_angry": ("angry", ["sweat"]),
+        # Génériques
+        "smile": ("smile", ["blush"]),
+        "neutral": ("neutral", []),
+        "stress": ("stress", ["sweat"]),
+        "shock": ("shock", ["sweat"]),
+        "happy": ("happy", ["blush"]),
+        "relaxed": ("sleep", ["blush"]),
+        "mamie": ("smile", ["round_glasses", "blush"]),
+        "mustache_smile": ("smile", ["mustache", "blush"]),
+        "student_cool": ("cool", ["sunglasses"]),
+    }
+    for name, (e, o) in presets.items():
+        make_face(e, o, os.path.join(out, name + ".png"))
+    print(len(presets), "visages ->", out)

@@ -1,0 +1,701 @@
+{
+ "total": 118.62,
+ "events": [
+  {
+   "id": "N01",
+   "type": "vo",
+   "file": "../audio_v7/narr.wav",
+   "src_in": 0.132,
+   "src_out": 2.663,
+   "at": 0.0,
+   "dur": 2.388,
+   "tempo": 1.06
+  },
+  {
+   "id": "N02",
+   "type": "vo",
+   "file": "../audio_v7/narr.wav",
+   "src_in": 2.704,
+   "src_out": 5.771,
+   "at": 2.788,
+   "dur": 2.893,
+   "tempo": 1.06
+  },
+  {
+   "id": "N03",
+   "type": "vo",
+   "file": "../audio_v7/narr.wav",
+   "src_in": 5.873,
+   "src_out": 8.351,
+   "at": 6.081,
+   "dur": 2.338,
+   "tempo": 1.06
+  },
+  {
+   "id": "N04",
+   "type": "vo",
+   "file": "../audio_v7/narr.wav",
+   "src_in": 8.394,
+   "src_out": 10.922,
+   "at": 8.819,
+   "dur": 2.385,
+   "tempo": 1.06
+  },
+  {
+   "id": "N05",
+   "type": "vo",
+   "file": "../audio_v7/narr.wav",
+   "src_in": 10.984,
+   "src_out": 15.337,
+   "at": 11.654,
+   "dur": 4.107,
+   "tempo": 1.06
+  },
+  {
+   "id": "N06",
+   "type": "vo",
+   "file": "../audio_v7/narr.wav",
+   "src_in": 15.304,
+   "src_out": 17.278,
+   "at": 15.96,
+   "dur": 1.862,
+   "tempo": 1.06
+  },
+  {
+   "id": "G",
+   "type": "sfx",
+   "file": "../extraits/facile_a_grasp_large.wav",
+   "src_in": 0.0,
+   "src_out": 3.52,
+   "at": 17.923,
+   "dur": 3.52,
+   "tempo": 1.0
+  },
+  {
+   "id": "N07",
+   "type": "vo",
+   "file": "../audio_v7/narr.wav",
+   "src_in": 17.236,
+   "src_out": 19.771,
+   "at": 21.693,
+   "dur": 2.392,
+   "tempo": 1.06
+  },
+  {
+   "id": "R1",
+   "type": "sfx",
+   "file": "../extraits/refrain_chill_chill_just_vibin_B_naturel.wav",
+   "src_in": 0.0,
+   "src_out": 1.62,
+   "at": 24.134,
+   "dur": 1.62,
+   "tempo": 1.0
+  },
+  {
+   "id": "N08",
+   "type": "vo",
+   "file": "../audio_v7/narr.wav",
+   "src_in": 20.343,
+   "src_out": 21.448,
+   "at": 25.954,
+   "dur": 1.042,
+   "tempo": 1.06
+  },
+  {
+   "id": "N09",
+   "type": "vo",
+   "file": "../audio_v7/narr.wav",
+   "src_in": 21.452,
+   "src_out": 25.484,
+   "at": 27.197,
+   "dur": 3.804,
+   "tempo": 1.06
+  },
+  {
+   "id": "R2",
+   "type": "sfx",
+   "file": "../extraits/refrain_chill_chill_just_vibin_B_naturel.wav",
+   "src_in": 0.0,
+   "src_out": 1.62,
+   "at": 31.05,
+   "dur": 1.62,
+   "tempo": 1.0
+  },
+  {
+   "id": "N10",
+   "type": "vo",
+   "file": "../audio_v8/narr8.wav",
+   "src_in": 0.002,
+   "src_out": 1.18,
+   "at": 32.77,
+   "dur": 1.122,
+   "tempo": 1.05
+  },
+  {
+   "id": "N11",
+   "type": "vo",
+   "file": "../audio_v8/narr8.wav",
+   "src_in": 1.18,
+   "src_out": 5.25,
+   "at": 33.892,
+   "dur": 3.876,
+   "tempo": 1.05
+  },
+  {
+   "id": "N12",
+   "type": "vo",
+   "file": "../audio_v8/narr8.wav",
+   "src_in": 5.25,
+   "src_out": 12.62,
+   "at": 37.768,
+   "dur": 7.019,
+   "tempo": 1.05
+  },
+  {
+   "id": "N13",
+   "type": "vo",
+   "file": "../audio_v8/narr8.wav",
+   "src_in": 12.62,
+   "src_out": 20.02,
+   "at": 44.788,
+   "dur": 7.048,
+   "tempo": 1.05
+  },
+  {
+   "id": "N14",
+   "type": "vo",
+   "file": "../audio_v8/narr8.wav",
+   "src_in": 20.02,
+   "src_out": 23.29,
+   "at": 51.835,
+   "dur": 3.114,
+   "tempo": 1.05
+  },
+  {
+   "id": "N15",
+   "type": "vo",
+   "file": "../audio_v8/narr8.wav",
+   "src_in": 23.29,
+   "src_out": 26.45,
+   "at": 54.949,
+   "dur": 3.01,
+   "tempo": 1.05
+  },
+  {
+   "id": "N16",
+   "type": "vo",
+   "file": "../audio_v8/narr8.wav",
+   "src_in": 26.45,
+   "src_out": 29.55,
+   "at": 57.959,
+   "dur": 2.952,
+   "tempo": 1.05
+  },
+  {
+   "id": "N17",
+   "type": "vo",
+   "file": "../audio_v8/narr8.wav",
+   "src_in": 29.55,
+   "src_out": 32.46,
+   "at": 60.911,
+   "dur": 2.771,
+   "tempo": 1.05
+  },
+  {
+   "id": "N18",
+   "type": "vo",
+   "file": "../audio_v8/narr8.wav",
+   "src_in": 32.46,
+   "src_out": 35.58,
+   "at": 63.683,
+   "dur": 2.971,
+   "tempo": 1.05
+  },
+  {
+   "id": "N19",
+   "type": "vo",
+   "file": "../audio_v8/narr8.wav",
+   "src_in": 35.58,
+   "src_out": 37.53,
+   "at": 66.654,
+   "dur": 1.857,
+   "tempo": 1.05
+  },
+  {
+   "id": "LE1",
+   "type": "vo",
+   "file": "../audio_v5/lea.mp3",
+   "src_in": 0.14,
+   "src_out": 1.76,
+   "at": 68.561,
+   "dur": 1.62,
+   "tempo": 1.0
+  },
+  {
+   "id": "N20",
+   "type": "vo",
+   "file": "../audio_v8/narr8.wav",
+   "src_in": 37.53,
+   "src_out": 40.95,
+   "at": 70.231,
+   "dur": 3.257,
+   "tempo": 1.05
+  },
+  {
+   "id": "K1",
+   "type": "vo",
+   "file": "../audio_v7/kevin7.mp3",
+   "src_in": 0.18,
+   "src_out": 3.15,
+   "at": 73.538,
+   "dur": 2.97,
+   "tempo": 1.0
+  },
+  {
+   "id": "N21",
+   "type": "vo",
+   "file": "../audio_v8/narr8.wav",
+   "src_in": 40.95,
+   "src_out": 42.69,
+   "at": 76.558,
+   "dur": 1.657,
+   "tempo": 1.05
+  },
+  {
+   "id": "N22",
+   "type": "vo",
+   "file": "../audio_v8/narr8.wav",
+   "src_in": 42.69,
+   "src_out": 46.83,
+   "at": 78.216,
+   "dur": 3.943,
+   "tempo": 1.05
+  },
+  {
+   "id": "LE2",
+   "type": "vo",
+   "file": "../audio_v5/lea.mp3",
+   "src_in": 2.44,
+   "src_out": 3.62,
+   "at": 82.208,
+   "dur": 1.18,
+   "tempo": 1.0
+  },
+  {
+   "id": "N23",
+   "type": "vo",
+   "file": "../audio_v8/narr8.wav",
+   "src_in": 46.83,
+   "src_out": 48.75,
+   "at": 83.438,
+   "dur": 1.829,
+   "tempo": 1.05
+  },
+  {
+   "id": "K2",
+   "type": "vo",
+   "file": "../audio_v7/kevin7.mp3",
+   "src_in": 4.62,
+   "src_out": 6.1,
+   "at": 85.317,
+   "dur": 1.48,
+   "tempo": 1.0
+  },
+  {
+   "id": "N24",
+   "type": "vo",
+   "file": "../audio_v8/narr8.wav",
+   "src_in": 48.75,
+   "src_out": 53.57,
+   "at": 86.847,
+   "dur": 4.59,
+   "tempo": 1.05
+  },
+  {
+   "id": "N25",
+   "type": "vo",
+   "file": "../audio_v8/narr8.wav",
+   "src_in": 53.57,
+   "src_out": 55.67,
+   "at": 91.438,
+   "dur": 2.0,
+   "tempo": 1.05
+  },
+  {
+   "id": "N26",
+   "type": "vo",
+   "file": "../audio_v8/narr8.wav",
+   "src_in": 55.67,
+   "src_out": 58.09,
+   "at": 93.438,
+   "dur": 2.305,
+   "tempo": 1.05
+  },
+  {
+   "id": "N27",
+   "type": "vo",
+   "file": "../audio_v8/narr8.wav",
+   "src_in": 58.09,
+   "src_out": 61.37,
+   "at": 95.742,
+   "dur": 3.124,
+   "tempo": 1.05
+  },
+  {
+   "id": "N28",
+   "type": "vo",
+   "file": "../audio_v8/narr8.wav",
+   "src_in": 61.37,
+   "src_out": 63.06,
+   "at": 98.866,
+   "dur": 1.61,
+   "tempo": 1.05
+  },
+  {
+   "id": "N29",
+   "type": "vo",
+   "file": "../audio_v8/narr8.wav",
+   "src_in": 63.06,
+   "src_out": 64.14,
+   "at": 100.476,
+   "dur": 1.029,
+   "tempo": 1.05
+  },
+  {
+   "id": "N30",
+   "type": "vo",
+   "file": "../audio_v8/narr8.wav",
+   "src_in": 64.14,
+   "src_out": 65.53,
+   "at": 101.504,
+   "dur": 1.324,
+   "tempo": 1.05
+  },
+  {
+   "id": "N31",
+   "type": "vo",
+   "file": "../audio_v8/narr8.wav",
+   "src_in": 65.53,
+   "src_out": 69.53,
+   "at": 102.828,
+   "dur": 3.81,
+   "tempo": 1.05
+  },
+  {
+   "id": "J1",
+   "type": "vo",
+   "file": "../audio_v8/narr8.wav",
+   "src_in": 69.53,
+   "src_out": 70.94,
+   "at": 106.638,
+   "dur": 1.343,
+   "tempo": 1.05
+  },
+  {
+   "id": "N32",
+   "type": "vo",
+   "file": "../audio_v8/narr8.wav",
+   "src_in": 70.94,
+   "src_out": 73.03,
+   "at": 107.98,
+   "dur": 1.99,
+   "tempo": 1.05
+  },
+  {
+   "id": "N33",
+   "type": "vo",
+   "file": "../audio_v8/narr8.wav",
+   "src_in": 73.03,
+   "src_out": 77.89,
+   "at": 109.971,
+   "dur": 4.629,
+   "tempo": 1.05
+  },
+  {
+   "id": "N34",
+   "type": "vo",
+   "file": "../audio_v8/narr8.wav",
+   "src_in": 77.89,
+   "src_out": 79.623,
+   "at": 114.599,
+   "dur": 1.65,
+   "tempo": 1.05
+  },
+  {
+   "id": "R3",
+   "type": "sfx",
+   "file": "../extraits/refrain_chill_chill_just_vibin_B_naturel.wav",
+   "src_in": 0.0,
+   "src_out": 1.62,
+   "at": 116.4,
+   "dur": 1.62,
+   "tempo": 1.0
+  },
+  {
+   "id": "END",
+   "type": "pad",
+   "file": null,
+   "src_in": 0,
+   "src_out": 0.6,
+   "at": 118.02,
+   "dur": 0.6,
+   "tempo": 1.0
+  },
+  {
+   "id": "thud",
+   "type": "thud",
+   "at": 66.454,
+   "dur": 0.0
+  },
+  {
+   "id": "ding",
+   "type": "ding",
+   "at": 79.199,
+   "dur": 0.0
+  }
+ ],
+ "edit": [
+  [
+   "v01_ville",
+   0.0,
+   2.788
+  ],
+  [
+   "v02_bloc",
+   2.788,
+   4.019
+  ],
+  [
+   "v03_bloc_pouce",
+   4.019,
+   6.081
+  ],
+  [
+   "v04_four",
+   6.081,
+   6.959
+  ],
+  [
+   "v05_chamallow",
+   6.959,
+   8.819
+  ],
+  [
+   "v06_cockpit",
+   8.819,
+   9.908
+  ],
+  [
+   "v07_hamac",
+   9.908,
+   11.654
+  ],
+  [
+   "v08_cafe",
+   11.654,
+   15.96
+  ],
+  [
+   "w_regle",
+   15.96,
+   21.693
+  ],
+  [
+   "w_brigade_danse",
+   21.693,
+   25.954
+  ],
+  [
+   "w_camp_arrivee",
+   25.954,
+   27.197
+  ],
+  [
+   "v13_camp_yoga",
+   27.197,
+   29.546
+  ],
+  [
+   "v12_camp_hp",
+   29.546,
+   32.77
+  ],
+  [
+   "v14_camp_barbu",
+   32.77,
+   33.892
+  ],
+  [
+   "v15_julien",
+   33.892,
+   37.768
+  ],
+  [
+   "w_demande",
+   37.768,
+   44.279
+  ],
+  [
+   "v17_av1",
+   44.279,
+   45.388
+  ],
+  [
+   "w_lit",
+   45.388,
+   54.642
+  ],
+  [
+   "v20_av2",
+   54.642,
+   55.699
+  ],
+  [
+   "v21_gros_plan",
+   55.699,
+   57.959
+  ],
+  [
+   "v22_tableau",
+   57.959,
+   60.911
+  ],
+  [
+   "w_meditation",
+   60.911,
+   63.683
+  ],
+  [
+   "w_calendrier",
+   63.683,
+   66.654
+  ],
+  [
+   "v27_jourj",
+   66.654,
+   70.231
+  ],
+  [
+   "v28_kevin",
+   70.231,
+   73.538
+  ],
+  [
+   "v29_kevin_gp",
+   73.538,
+   76.558
+  ],
+  [
+   "v31_velo",
+   76.558,
+   78.216
+  ],
+  [
+   "v32_passage",
+   78.216,
+   79.099
+  ],
+  [
+   "w_barrieres",
+   79.099,
+   80.38
+  ],
+  [
+   "v33_train",
+   80.38,
+   82.208
+  ],
+  [
+   "w_julien_rouge",
+   82.208,
+   85.317
+  ],
+  [
+   "w_kevin_relax",
+   85.317,
+   86.847
+  ],
+  [
+   "w_julien_calme",
+   86.847,
+   91.438
+  ],
+  [
+   "v38_barrieres",
+   91.438,
+   93.438
+  ],
+  [
+   "v39_bebe",
+   93.438,
+   98.866
+  ],
+  [
+   "w_cri",
+   98.866,
+   102.828
+  ],
+  [
+   "v41_porte",
+   102.828,
+   106.638
+  ],
+  [
+   "v42_pmf",
+   106.638,
+   107.98
+  ],
+  [
+   "w_durite",
+   107.98,
+   109.971
+  ],
+  [
+   "w_av3",
+   109.971,
+   112.269
+  ],
+  [
+   "w_campzen_fin",
+   112.269,
+   118.62
+  ]
+ ],
+ "marks": {
+  "w_regle": {
+   "face": 0.217,
+   "av1": 1.128,
+   "c1": 2.563,
+   "c2": 3.063,
+   "c3": 3.563,
+   "zen": 4.263
+  },
+  "w_demande": {
+   "genou": 2.24,
+   "glisse": 3.611,
+   "rebond": 4.221,
+   "egout": 5.897
+  },
+  "w_lit": {
+   "vis": 3.573,
+   "debout": 5.554,
+   "pose": 6.447,
+   "crac": 8.266
+  },
+  "w_calendrier": {
+   "stress": 2.04
+  },
+  "w_brigade_danse": {
+   "intervient": 0.969
+  },
+  "w_julien_calme": {
+   "respire": 0.354,
+   "calme": 3.592
+  },
+  "w_cri": {
+   "pleure": 1.009,
+   "rouge": 2.715,
+   "tomate": 3.345
+  }
+ }
+}
