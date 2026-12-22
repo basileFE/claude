@@ -49,3 +49,8 @@ videos/*/audio_v8/narr.wav
 videos/*/v8/tl.txt
 videos/*/v8/__pycache__/
 videos/*/audio_v8/narr8.wav
+videos/ville-siuu/blender/stills/
+videos/ville-siuu/blender/anim/
+videos/ville-siuu/blender/*.log
+videos/ville-siuu/blender/test_ronaldo_siuu.mp4
+videos/ville-siuu/out/

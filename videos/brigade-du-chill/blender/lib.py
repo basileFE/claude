@@ -465,6 +465,18 @@ def add_hair(ch, style, color, c):
             ln = rnd.uniform(0.6, 0.8)
             box(n + "_dread", (0.1, 0.1, ln), (x + dx, y + dy, z + 0.22 - ln / 2), color, bevel=0.035, parent=P,
                 rot=(math.radians(-10 * math.sin(a)), math.radians(-12 * math.cos(a)), 0))
+    elif style == "quiff":
+        # côtés très courts (dégradé) + dessus plaqué avec houppe relevée à l'avant
+        fade = "#5a3c28"
+        for sgn in (-1, 1):
+            box(n + "_fade", (0.06, 0.62, 0.34), (x + sgn * 0.405, y + 0.08, z + 0.2), fade, bevel=0.02, parent=P)
+        box(n + "_fadeback", (0.8, 0.08, 0.36), (x, y + 0.385, z + 0.18), fade, bevel=0.02, parent=P)
+        box(n + "_top", (0.74, 0.7, 0.14), (x, y + 0.04, z + 0.41), color, bevel=0.05, parent=P)
+        box(n + "_quiff", (0.66, 0.3, 0.3), (x, y - 0.2, z + 0.53), color, bevel=0.1, parent=P,
+            rot=(math.radians(-22), 0, 0))
+        # boucle d'oreille diamant
+        sphere(n + "_stud", 0.045, (x - 0.41, y + 0.02, z - 0.08), "#eaf6ff", parent=P, emit=0.6, seg=8)
+        sphere(n + "_stud", 0.045, (x + 0.41, y + 0.02, z - 0.08), "#eaf6ff", parent=P, emit=0.6, seg=8)
     elif style == "chef":
         box(n + "_band", (0.84, 0.8, 0.18), (x, y, z + 0.42), "#ffffff", bevel=0.04, parent=P)
         sphere(n + "_toque", 0.42, (x, y, z + 0.7), "#ffffff", parent=P, scale=(1, 1, 0.75))

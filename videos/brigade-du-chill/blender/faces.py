@@ -63,6 +63,16 @@ def mouth(d, kind, y=350):
         for i in range(1, 4):
             d.line([c - 80 + i * 40, y - 30, c - 80 + i * 40, y + 35], fill=INK, width=6)
         d.line([c - 80, y + 2, c + 80, y + 2], fill=INK, width=6)
+    elif kind == "grin":  # grand sourire dents blanches
+        d.chord([c - 95, y - 55, c + 95, y + 55], 0, 180, fill=INK)
+        d.chord([c - 82, y - 45, c + 82, y + 22], 0, 180, fill=WHITE)
+        d.rectangle([c - 82, y - 2, c + 82, y + 6], fill=WHITE)
+        for i in range(1, 6):
+            d.line([c - 82 + i * 27, y - 2, c - 82 + i * 27, y + 16], fill=(200, 200, 210, 255), width=3)
+    elif kind == "shout":  # grande bouche ouverte « SIUUU »
+        d.ellipse([c - 55, y - 50, c + 55, y + 70], fill=INK)
+        d.chord([c - 35, y + 20, c + 35, y + 66], 0, 180, fill=(240, 90, 110, 255))
+        d.rectangle([c - 40, y - 46, c + 40, y - 32], fill=WHITE)
     elif kind == "o":
         d.ellipse([c - 30, y - 30, c + 30, y + 40], fill=INK)
     elif kind == "flat":
@@ -88,6 +98,12 @@ def extras(d, opts):
         d.line([c + 40, 190, c + 80, 190], fill=(255, 255, 255, 140), width=8)
     if "mustache" in opts:
         d.chord([c - 70, 285, c + 70, 345], 180, 360, fill=(90, 55, 30, 255))
+    if "confident" in opts:  # sourcils hauts et fins, très sûr de lui
+        for x, sgn in ((c - 95, 1), (c + 95, -1)):
+            d.polygon([(x - 48 * sgn, 172), (x + 42 * sgn, 140), (x + 44 * sgn, 156), (x - 46 * sgn, 186)],
+                      fill=(40, 24, 14, 255))
+    if "stubble" in opts:  # barbe de trois jours très légère
+        d.chord([c - 160, 290, c + 160, 480], 0, 180, fill=(90, 55, 35, 45))
     if "sweat" in opts:
         x, y = c + 190, 110
         d.polygon([(x, y - 45), (x - 26, y + 5), (x + 26, y + 5)], fill=SWEAT)
@@ -111,6 +127,9 @@ EXPR = {
     "cry": ("squeeze", "worried", "open"),
     "yell": ("squeeze", "angry", "open"),
     "smug": ("dots", "flat", "smirk"),
+    "grin": ("dots", None, "grin"),
+    "siuu": ("squeeze", None, "shout"),
+    "wink_grin": ("happy", None, "grin"),
 }
 
 
@@ -173,6 +192,11 @@ if __name__ == "__main__":
         "barbu_zen": ("sleep", []),
         "shock_red": ("shock", ["sweat"]),
         "chill_red_eyes": ("cool", ["sunglasses"]),
+        # Ronaldo (caricature) : sourire éclatant, sourcils sûrs d'eux
+        "rona_grin": ("grin", ["confident", "stubble"]),
+        "rona_wink": ("wink_grin", ["confident", "stubble"]),
+        "rona_siuu": ("siuu", ["stubble"]),
+        "rona_cool": ("grin", ["sunglasses", "stubble"]),
     }
     for name, (e, o) in presets.items():
         make_face(e, o, os.path.join(out, name + ".png"))
