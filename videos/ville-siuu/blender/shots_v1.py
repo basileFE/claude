@@ -304,8 +304,8 @@ def s07_police(n):
 def s08_speed_arrive(n):
     s = "s08_speed_arrive"
     B.street(seed=4)
-    sp = speed((0, 18, 0.02), rot=180)
-    t_in = w(48) - 0.1
+    sp = speed((0, 18, 0.02), rot=0)
+    t_in = w(48) - 0.55
     for f in range(1, F(s, t_in) + 1, 2):  # course rapide depuis le fond
         u = (f - 1) / max(1, F(s, t_in) - 1); t = f / FPS; si = math.sin(t * 18)
         sp.root.location = (0, 18 - 16.5 * u, 0.02); sp.root.keyframe_insert("location", frame=f)
@@ -313,17 +313,17 @@ def s08_speed_arrive(n):
     # salto arrière sur « IShowSpeed »
     f1 = F(s, t_in)
     R = sp.root
-    R.rotation_euler = (0, 0, math.pi); R.keyframe_insert("rotation_euler", frame=f1)
+    R.rotation_euler = (0, 0, 0); R.keyframe_insert("rotation_euler", frame=f1)
     R.location = (0, 1.5, 0.02); R.keyframe_insert("location", frame=f1)
     R.location = (0, 1.5, 1.6); R.keyframe_insert("location", frame=f1 + 6)
-    R.rotation_euler = (-math.pi, 0, math.pi); R.keyframe_insert("rotation_euler", frame=f1 + 6)
+    R.rotation_euler = (math.pi, 0, 0); R.keyframe_insert("rotation_euler", frame=f1 + 6)
     R.location = (0, 1.5, 0.02); R.keyframe_insert("location", frame=f1 + 12)
-    R.rotation_euler = (-2 * math.pi, 0, math.pi); R.keyframe_insert("rotation_euler", frame=f1 + 12)
+    R.rotation_euler = (2 * math.pi, 0, 0); R.keyframe_insert("rotation_euler", frame=f1 + 12)
     sp.set_face("speed_hype", f1 + 12)
     sp.pose(f1 + 12, arms=(-150, -150), arms_side=(25, 25), hips_z=-0.08)
     sp.pose(f1 + 18, arms=(-160, -160), arms_side=(30, 30))
     cam = camera((0, -3.5, 2.0), (0, 6, 1.6), lens=32)
-    cam_move(cam, f1, f1 + 14, (0, -3.5, 2.0), (0, -1.6, 2.1), (0, 6, 1.6), (0, 1.5, 2.1))
+    cam_move(cam, f1, f1 + 14, (0, -3.5, 2.0), (0, -2.6, 2.2), (0, 6, 1.6), (0, 1.5, 2.0))
     return n
 
 
@@ -449,9 +449,8 @@ def s15_election(n):
 def s16_face_a_face(n):
     s = "s16_face_a_face"
     mairie_set()
-    cr = crowd(10, -5, 5, -3.5, -1.5, seed=5, faces=("happy",), rot=0)
-    for c in cr:
-        c.root.rotation_euler[2] = math.pi
+    cr = crowd(5, -5.2, -3.2, 0.0, 4.0, seed=5, faces=("happy",), rot=-60) + \
+        crowd(5, 3.2, 5.2, 0.0, 4.0, seed=15, faces=("happy",), rot=60)
     sp = speed((-1.2, 1.4, 0.1), rot=-90 + 180)
     r = ronaldo((1.2, 1.4, 0.1), rot=90, faces=("rona_grin", "rona_siuu", "rona_shock"))
     sp.root.rotation_euler[2] = math.radians(-90); r.root.rotation_euler[2] = math.radians(90)
@@ -465,9 +464,8 @@ def s16_face_a_face(n):
 def s17_ronaldo_siuu(n):
     s = "s17_ronaldo_siuu"
     mairie_set()
-    cr = crowd(10, -5, 5, -4, -2, seed=6, faces=("happy", "gen_siuu"), rot=0)
-    for c in cr:
-        c.root.rotation_euler[2] = math.pi
+    cr = crowd(5, -5.2, -2.6, 0.0, 4.0, seed=6, faces=("happy", "gen_siuu"), rot=-60) + \
+        crowd(5, 2.6, 5.2, 0.0, 4.0, seed=16, faces=("happy", "gen_siuu"), rot=60)
     r = ronaldo((0, 2.4, 0.1), faces=("rona_grin", "rona_siuu", "rona_wink"))
     # élan : petits pas sur place
     fl = F(s, ev("parfaite…") + 0.35)
@@ -535,7 +533,7 @@ def s19_victoire(n):
 def s20_loi(n):
     s = "s20_loi"
     mairie_set()
-    poster((0, 6.5, 4.35), "LOI N°1 : ABOYER", color="#111111", w=5.2, h=1.0, size=0.42)
+    pass  # la loi s affiche en texte au montage
     box("pupitre", (1.0, 0.6, 1.1), (0, 1.9, 0.6), "#8d6e63", bevel=0.05)
     sp = speed((0, 2.5, 0.1))
     sash(sp)

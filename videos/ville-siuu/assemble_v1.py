@@ -67,6 +67,8 @@ for e in EV:
     elif e["type"] == "wouf":
         overlays.append({"type": "impact", "text": "WOUF !", "start": e["at"] + 0.02, "end": e["at"] + e["dur"] + 0.25,
                          "color": "FFFFFF"})
+# la nouvelle loi, en grand (plan s20)
+overlays.append({"type": "impact", "text": r"{\fs96}LOI N°1 : ABOYER", "start": WD[137]["start"], "end": WD[148]["start"]})
 cap_json = os.path.join(TMP, "captions.json")
 json.dump({"segments": [{"speaker": "narrateur", "words": words}], "overlays": overlays},
           open(cap_json, "w"), ensure_ascii=False)
