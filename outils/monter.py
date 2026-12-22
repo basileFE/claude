@@ -98,6 +98,9 @@ def sous_titres(mots, duree, par_ligne=24):
             if out[-1] and len(out[-1]) + 1 + len(m["txt"]) > par_ligne:
                 out.append("")
             out[-1] = (out[-1] + " " + m["txt"]).strip()
+        if len(out) == 2:       # équilibre les deux lignes
+            t = [m["txt"] for m in ms]
+            out = min(([" ".join(t[:k]), " ".join(t[k:])] for k in range(1, len(t))), key=lambda l: max(map(len, l)))
         return out
 
     def couper(ph):
@@ -138,9 +141,13 @@ def sous_titres(mots, duree, par_ligne=24):
     return res
 
 
-def ecrire_ass(f, blocs, bornes, cartons):
+def ecrire_ass(f, blocs, bornes, cartons, filigrane=""):
     h = lambda s: f"{int(s // 3600)}:{int(s % 3600 // 60):02d}:{s % 60:05.2f}"
     propre = lambda t: t.replace("{", "(").replace("}", ")")
+    # Écran : « | » = saut de ligne, « [rouge:18 M$] » et « [vert:477 M$] » = montants en couleur
+    coul = {"rouge": "&H3539E5&", "vert": "&H47A043&"}
+    ecran = lambda t: re.sub(r"\[(rouge|vert):([^\]]+)\]", lambda m: f"{{\\1c{coul[m[1]]}}}{m[2]}{{\\1c&HFFFFFF&}}",
+                             propre(t)).replace("|", "\\N")
     s = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {L}
@@ -155,12 +162,14 @@ Style: Titre,Inter,88,&H00FFFFFF,&H00000000,&H00000000,1,1,7,0,8,110,110,270
 [Events]
 Format: Layer, Start, End, Style, Text
 """
+    if filigrane:
+        s += f"Dialogue: 2,{h(0)},{h(bornes[-1])},Voix,{{\\an8\\fs44\\pos({L // 2},150)}}{propre(filigrane)}\n"
     for i, b in enumerate(blocs):
         if b["ecran"]:
             a, z = bornes[i], bornes[i + 1]
             if 0 < i < len(blocs) - 1:
                 z = min(z, a + 5)
-            s += f"Dialogue: 1,{h(a)},{h(z)},Titre,{{\\fad(150,150)}}{propre(b['ecran'])}\n"
+            s += f"Dialogue: 1,{h(a)},{h(z)},Titre,{{\\fad(150,150)}}{ecran(b['ecran'])}\n"
     for a, z, t in cartons:
         s += f"Dialogue: 0,{h(a)},{h(z)},Voix,{propre(t)}\n"
     f.write_text(s, "utf-8")
@@ -183,6 +192,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("dossier", type=Path)
     ap.add_argument("--essai", action="store_true")
+    ap.add_argument("--filigrane", default="", help="texte affiché en permanence (maquettes)")
     a = ap.parse_args()
     d = a.dossier
     blocs = lire_script(d / "script.md")
@@ -212,7 +222,7 @@ def main():
 
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
-        ecrire_ass(tmp / "t.ass", blocs, bornes, sous_titres(mots, duree))
+        ecrire_ass(tmp / "t.ass", blocs, bornes, sous_titres(mots, duree), a.filigrane)
         coupes = [(f, bornes[i] + (bornes[i + 1] - bornes[i]) * k / len(fs))
                   for i, fs in enumerate(plans) for k, f in enumerate(fs)]
         im = [round(t * FPS) for _, t in coupes] + [int(-(-duree * FPS // 1))]
