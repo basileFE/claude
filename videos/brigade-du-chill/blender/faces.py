@@ -220,6 +220,20 @@ if __name__ == "__main__":
         "speed_hype": ("hype", ["thin_mustache", "hype_brows", "goatee"]),
         "speed_bark": ("bark", ["thin_mustache", "goatee"]),
         "speed_shock": ("shock", ["thin_mustache", "goatee"]),
+        "rona_bark": ("bark", ["stubble"]),
+        "rona_sad": ("cry", ["stubble"]),
+        "rona_shock": ("shock", ["stubble"]),
+        "gen_siuu": ("siuu", ["blush"]),
+        "gen_bark": ("bark", []),
+        "mustache_siuu": ("siuu", ["mustache"]),
+        "mustache_bark": ("bark", ["mustache"]),
+        "mamie_siuu": ("siuu", ["round_glasses"]),
+        "mamie_bark": ("bark", ["round_glasses"]),
+        "cop": ("smile", ["mustache"]),
+        "cop_siuu": ("siuu", ["mustache"]),
+        "cop_bark": ("bark", ["mustache"]),
+        "cop_angry": ("angry", ["mustache"]),
+        "baby_siuu": ("siuu", ["blush"]),
     }
     for name, (e, o) in presets.items():
         make_face(e, o, os.path.join(out, name + ".png"))

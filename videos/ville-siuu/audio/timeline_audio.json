@@ -1,0 +1,956 @@
+{
+ "words": [
+  {
+   "w": "Dans",
+   "start": 0.08,
+   "end": 0.16
+  },
+  {
+   "w": "cette",
+   "start": 0.24,
+   "end": 0.4
+  },
+  {
+   "w": "ville,",
+   "start": 0.52,
+   "end": 0.76
+  },
+  {
+   "w": "Cristiano",
+   "start": 0.88,
+   "end": 1.28
+  },
+  {
+   "w": "Ronaldo",
+   "start": 1.36,
+   "end": 1.84
+  },
+  {
+   "w": "est",
+   "start": 1.88,
+   "end": 1.92
+  },
+  {
+   "w": "le",
+   "start": 2.0,
+   "end": 2.08
+  },
+  {
+   "w": "maire.",
+   "start": 2.16,
+   "end": 2.6
+  },
+  {
+   "w": "Et",
+   "start": 2.72,
+   "end": 2.76
+  },
+  {
+   "w": "ici,",
+   "start": 2.8,
+   "end": 3.24
+  },
+  {
+   "w": "dès",
+   "start": 3.36,
+   "end": 3.44
+  },
+  {
+   "w": "que",
+   "start": 3.48,
+   "end": 3.52
+  },
+  {
+   "w": "tu",
+   "start": 3.56,
+   "end": 3.6
+  },
+  {
+   "w": "réussis",
+   "start": 3.68,
+   "end": 3.92
+  },
+  {
+   "w": "un",
+   "start": 4.0,
+   "end": 4.08
+  },
+  {
+   "w": "truc…",
+   "start": 4.12,
+   "end": 4.56
+  },
+  {
+   "w": "tu",
+   "start": 4.72,
+   "end": 4.76
+  },
+  {
+   "w": "dois",
+   "start": 4.8,
+   "end": 4.96
+  },
+  {
+   "w": "faire…",
+   "start": 5.04,
+   "end": 5.52
+  },
+  {
+   "w": "Le",
+   "start": 7.36,
+   "end": 7.44
+  },
+  {
+   "w": "boulanger",
+   "start": 7.52,
+   "end": 7.92
+  },
+  {
+   "w": "réussit",
+   "start": 8.0,
+   "end": 8.32
+  },
+  {
+   "w": "sa",
+   "start": 8.36,
+   "end": 8.4
+  },
+  {
+   "w": "baguette…",
+   "start": 8.48,
+   "end": 9.04
+  },
+  {
+   "w": "La",
+   "start": 10.68,
+   "end": 10.76
+  },
+  {
+   "w": "mamie",
+   "start": 10.8,
+   "end": 11.08
+  },
+  {
+   "w": "traverse",
+   "start": 11.16,
+   "end": 11.56
+  },
+  {
+   "w": "la",
+   "start": 11.6,
+   "end": 11.64
+  },
+  {
+   "w": "route…",
+   "start": 11.72,
+   "end": 12.12
+  },
+  {
+   "w": "Le",
+   "start": 13.76,
+   "end": 13.84
+  },
+  {
+   "w": "bébé",
+   "start": 13.92,
+   "end": 14.24
+  },
+  {
+   "w": "fait",
+   "start": 14.32,
+   "end": 14.4
+  },
+  {
+   "w": "son",
+   "start": 14.48,
+   "end": 14.64
+  },
+  {
+   "w": "premier",
+   "start": 14.72,
+   "end": 15.04
+  },
+  {
+   "w": "rot…",
+   "start": 15.12,
+   "end": 15.46
+  },
+  {
+   "w": "Et",
+   "start": 17.16,
+   "end": 17.24
+  },
+  {
+   "w": "même",
+   "start": 17.32,
+   "end": 17.48
+  },
+  {
+   "w": "la",
+   "start": 17.56,
+   "end": 17.64
+  },
+  {
+   "w": "police…",
+   "start": 17.72,
+   "end": 18.34
+  },
+  {
+   "w": "Et",
+   "start": 20.184,
+   "end": 20.2
+  },
+  {
+   "w": "un",
+   "start": 20.28,
+   "end": 20.36
+  },
+  {
+   "w": "jour…",
+   "start": 20.44,
+   "end": 21.12
+  },
+  {
+   "w": "un",
+   "start": 21.16,
+   "end": 21.32
+  },
+  {
+   "w": "nouveau",
+   "start": 21.373,
+   "end": 21.64
+  },
+  {
+   "w": "est",
+   "start": 21.72,
+   "end": 21.8
+  },
+  {
+   "w": "arrivé",
+   "start": 21.92,
+   "end": 22.12
+  },
+  {
+   "w": "en",
+   "start": 22.16,
+   "end": 22.2
+  },
+  {
+   "w": "ville.",
+   "start": 22.28,
+   "end": 22.68
+  },
+  {
+   "w": "IShowSpeed.",
+   "start": 22.92,
+   "end": 23.84
+  },
+  {
+   "w": "Lui,",
+   "start": 23.96,
+   "end": 24.333
+  },
+  {
+   "w": "il",
+   "start": 24.387,
+   "end": 24.44
+  },
+  {
+   "w": "faisait",
+   "start": 24.48,
+   "end": 24.68
+  },
+  {
+   "w": "des",
+   "start": 24.8,
+   "end": 24.92
+  },
+  {
+   "w": "SIUUU",
+   "start": 25.08,
+   "end": 25.48
+  },
+  {
+   "w": "pour",
+   "start": 25.56,
+   "end": 25.72
+  },
+  {
+   "w": "tout.",
+   "start": 25.8,
+   "end": 26.24
+  },
+  {
+   "w": "Même",
+   "start": 26.28,
+   "end": 26.44
+  },
+  {
+   "w": "quand",
+   "start": 26.52,
+   "end": 26.6
+  },
+  {
+   "w": "il",
+   "start": 26.68,
+   "end": 26.76
+  },
+  {
+   "w": "ratait.",
+   "start": 26.8,
+   "end": 27.347
+  },
+  {
+   "w": "Il",
+   "start": 27.373,
+   "end": 27.4
+  },
+  {
+   "w": "fait",
+   "start": 27.48,
+   "end": 27.56
+  },
+  {
+   "w": "tomber",
+   "start": 27.64,
+   "end": 27.8
+  },
+  {
+   "w": "sa",
+   "start": 27.88,
+   "end": 27.96
+  },
+  {
+   "w": "glace…",
+   "start": 28.04,
+   "end": 28.54
+  },
+  {
+   "w": "Il",
+   "start": 30.187,
+   "end": 30.24
+  },
+  {
+   "w": "se",
+   "start": 30.32,
+   "end": 30.4
+  },
+  {
+   "w": "prend",
+   "start": 30.48,
+   "end": 30.56
+  },
+  {
+   "w": "un",
+   "start": 30.64,
+   "end": 30.72
+  },
+  {
+   "w": "poteau…",
+   "start": 30.76,
+   "end": 31.3
+  },
+  {
+   "w": "Et",
+   "start": 32.893,
+   "end": 32.92
+  },
+  {
+   "w": "quand",
+   "start": 33.0,
+   "end": 33.08
+  },
+  {
+   "w": "il",
+   "start": 33.16,
+   "end": 33.24
+  },
+  {
+   "w": "était",
+   "start": 33.36,
+   "end": 33.48
+  },
+  {
+   "w": "trop",
+   "start": 33.52,
+   "end": 33.64
+  },
+  {
+   "w": "content…",
+   "start": 33.72,
+   "end": 34.307
+  },
+  {
+   "w": "il",
+   "start": 34.333,
+   "end": 34.36
+  },
+  {
+   "w": "aboyait.",
+   "start": 34.44,
+   "end": 35.06
+  },
+  {
+   "w": "En",
+   "start": 36.181,
+   "end": 36.261
+  },
+  {
+   "w": "une",
+   "start": 36.341,
+   "end": 36.421
+  },
+  {
+   "w": "semaine,",
+   "start": 36.501,
+   "end": 37.021
+  },
+  {
+   "w": "toute",
+   "start": 37.061,
+   "end": 37.221
+  },
+  {
+   "w": "la",
+   "start": 37.301,
+   "end": 37.381
+  },
+  {
+   "w": "ville",
+   "start": 37.461,
+   "end": 37.541
+  },
+  {
+   "w": "l'imitait.",
+   "start": 37.621,
+   "end": 38.288
+  },
+  {
+   "w": "Même",
+   "start": 38.314,
+   "end": 38.421
+  },
+  {
+   "w": "la",
+   "start": 38.461,
+   "end": 38.501
+  },
+  {
+   "w": "statue",
+   "start": 38.581,
+   "end": 38.901
+  },
+  {
+   "w": "du",
+   "start": 38.941,
+   "end": 38.981
+  },
+  {
+   "w": "maire",
+   "start": 39.061,
+   "end": 39.221
+  },
+  {
+   "w": "a",
+   "start": 39.248,
+   "end": 39.274
+  },
+  {
+   "w": "été",
+   "start": 39.301,
+   "end": 39.461
+  },
+  {
+   "w": "tournée",
+   "start": 39.501,
+   "end": 39.701
+  },
+  {
+   "w": "vers",
+   "start": 39.781,
+   "end": 39.861
+  },
+  {
+   "w": "lui.",
+   "start": 39.901,
+   "end": 40.381
+  },
+  {
+   "w": "Alors",
+   "start": 40.421,
+   "end": 40.661
+  },
+  {
+   "w": "Speed",
+   "start": 40.741,
+   "end": 40.981
+  },
+  {
+   "w": "a",
+   "start": 41.061,
+   "end": 41.141
+  },
+  {
+   "w": "lancé",
+   "start": 41.181,
+   "end": 41.421
+  },
+  {
+   "w": "une",
+   "start": 41.461,
+   "end": 41.501
+  },
+  {
+   "w": "élection.",
+   "start": 41.541,
+   "end": 42.221
+  },
+  {
+   "w": "Lui",
+   "start": 42.261,
+   "end": 42.581
+  },
+  {
+   "w": "contre",
+   "start": 42.741,
+   "end": 42.901
+  },
+  {
+   "w": "Ronaldo.",
+   "start": 42.941,
+   "end": 43.674
+  },
+  {
+   "w": "Le",
+   "start": 43.728,
+   "end": 43.781
+  },
+  {
+   "w": "meilleur",
+   "start": 43.821,
+   "end": 44.181
+  },
+  {
+   "w": "SIUUU",
+   "start": 44.261,
+   "end": 44.821
+  },
+  {
+   "w": "gagne",
+   "start": 44.861,
+   "end": 44.981
+  },
+  {
+   "w": "la",
+   "start": 45.061,
+   "end": 45.141
+  },
+  {
+   "w": "mairie.",
+   "start": 45.221,
+   "end": 45.821
+  },
+  {
+   "w": "Ronaldo :",
+   "start": 45.941,
+   "end": 46.714
+  },
+  {
+   "w": "saut",
+   "start": 46.741,
+   "end": 46.901
+  },
+  {
+   "w": "parfait,",
+   "start": 47.021,
+   "end": 47.581
+  },
+  {
+   "w": "réception",
+   "start": 47.621,
+   "end": 48.101
+  },
+  {
+   "w": "parfaite…",
+   "start": 48.181,
+   "end": 48.801
+  },
+  {
+   "w": "Speed :",
+   "start": 50.661,
+   "end": 51.301
+  },
+  {
+   "w": "il",
+   "start": 51.341,
+   "end": 51.381
+  },
+  {
+   "w": "court,",
+   "start": 51.461,
+   "end": 51.901
+  },
+  {
+   "w": "salto,",
+   "start": 51.941,
+   "end": 52.461
+  },
+  {
+   "w": "double",
+   "start": 52.501,
+   "end": 52.741
+  },
+  {
+   "w": "vrille…",
+   "start": 52.821,
+   "end": 53.261
+  },
+  {
+   "w": "et",
+   "start": 53.301,
+   "end": 53.381
+  },
+  {
+   "w": "atterrit…",
+   "start": 53.461,
+   "end": 54.141
+  },
+  {
+   "w": "sur",
+   "start": 54.181,
+   "end": 54.261
+  },
+  {
+   "w": "le",
+   "start": 54.341,
+   "end": 54.421
+  },
+  {
+   "w": "maire.",
+   "start": 54.461,
+   "end": 54.961
+  },
+  {
+   "w": "Speed",
+   "start": 55.571,
+   "end": 55.731
+  },
+  {
+   "w": "a",
+   "start": 55.811,
+   "end": 55.851
+  },
+  {
+   "w": "gagné.",
+   "start": 55.891,
+   "end": 56.491
+  },
+  {
+   "w": "Et",
+   "start": 56.531,
+   "end": 56.611
+  },
+  {
+   "w": "sa",
+   "start": 56.691,
+   "end": 56.771
+  },
+  {
+   "w": "première",
+   "start": 56.851,
+   "end": 57.091
+  },
+  {
+   "w": "loi",
+   "start": 57.211,
+   "end": 57.331
+  },
+  {
+   "w": "est",
+   "start": 57.411,
+   "end": 57.491
+  },
+  {
+   "w": "tombée",
+   "start": 57.531,
+   "end": 57.771
+  },
+  {
+   "w": "le",
+   "start": 57.811,
+   "end": 57.891
+  },
+  {
+   "w": "lendemain :",
+   "start": 57.931,
+   "end": 58.571
+  },
+  {
+   "w": "dans",
+   "start": 58.591,
+   "end": 58.691
+  },
+  {
+   "w": "cette",
+   "start": 58.731,
+   "end": 58.851
+  },
+  {
+   "w": "ville,",
+   "start": 58.931,
+   "end": 59.371
+  },
+  {
+   "w": "quand",
+   "start": 59.411,
+   "end": 59.491
+  },
+  {
+   "w": "tu",
+   "start": 59.531,
+   "end": 59.571
+  },
+  {
+   "w": "réussis",
+   "start": 59.651,
+   "end": 59.971
+  },
+  {
+   "w": "un",
+   "start": 60.011,
+   "end": 60.051
+  },
+  {
+   "w": "truc…",
+   "start": 60.131,
+   "end": 60.651
+  },
+  {
+   "w": "tu",
+   "start": 60.691,
+   "end": 60.771
+  },
+  {
+   "w": "dois",
+   "start": 60.851,
+   "end": 61.091
+  },
+  {
+   "w": "aboyer.",
+   "start": 61.171,
+   "end": 61.838
+  },
+  {
+   "w": "Le",
+   "start": 61.864,
+   "end": 61.891
+  },
+  {
+   "w": "boulanger…",
+   "start": 61.971,
+   "end": 62.631
+  },
+  {
+   "w": "La",
+   "start": 63.384,
+   "end": 63.411
+  },
+  {
+   "w": "mamie…",
+   "start": 63.491,
+   "end": 63.971
+  },
+  {
+   "w": "La",
+   "start": 64.672,
+   "end": 64.752
+  },
+  {
+   "w": "police…",
+   "start": 64.832,
+   "end": 65.492
+  },
+  {
+   "w": "Et",
+   "start": 66.272,
+   "end": 66.312
+  },
+  {
+   "w": "l'ancien",
+   "start": 66.352,
+   "end": 66.672
+  },
+  {
+   "w": "maire ?",
+   "start": 66.712,
+   "end": 67.339
+  },
+  {
+   "w": "Il",
+   "start": 67.365,
+   "end": 67.392
+  },
+  {
+   "w": "a",
+   "start": 67.472,
+   "end": 67.512
+  },
+  {
+   "w": "essayé",
+   "start": 67.552,
+   "end": 67.832
+  },
+  {
+   "w": "de",
+   "start": 67.872,
+   "end": 67.912
+  },
+  {
+   "w": "résister…",
+   "start": 67.952,
+   "end": 68.912
+  },
+  {
+   "w": "siu…",
+   "start": 69.072,
+   "end": 69.912
+  },
+  {
+   "w": "Amende.",
+   "start": 70.085,
+   "end": 70.792
+  },
+  {
+   "w": "Alors…",
+   "start": 70.832,
+   "end": 71.592
+  },
+  {
+   "w": "il",
+   "start": 71.632,
+   "end": 71.712
+  },
+  {
+   "w": "a",
+   "start": 71.752,
+   "end": 71.792
+  },
+  {
+   "w": "aboyé.",
+   "start": 71.872,
+   "end": 72.432
+  }
+ ],
+ "events": [
+  {
+   "type": "siuu",
+   "file": "siuu_maire.wav",
+   "after": "faire…",
+   "i": 18,
+   "at": 5.64,
+   "dur": 1.5
+  },
+  {
+   "type": "siuu",
+   "file": "siuu_boulanger.wav",
+   "after": "baguette…",
+   "i": 23,
+   "at": 9.12,
+   "dur": 1.3
+  },
+  {
+   "type": "siuu",
+   "file": "siuu_boulanger.wav",
+   "after": "route…",
+   "i": 28,
+   "at": 12.24,
+   "dur": 1.3
+  },
+  {
+   "type": "siuu",
+   "file": "siuu_boulanger.wav",
+   "after": "rot…",
+   "i": 34,
+   "at": 15.52,
+   "dur": 1.3
+  },
+  {
+   "type": "siuu",
+   "file": "siuu_maire.wav",
+   "after": "police…",
+   "i": 38,
+   "at": 18.4,
+   "dur": 1.5
+  },
+  {
+   "type": "siuu",
+   "file": "siuu_boulanger.wav",
+   "after": "glace…",
+   "i": 64,
+   "at": 28.6,
+   "dur": 1.3
+  },
+  {
+   "type": "siuu",
+   "file": "siuu_boulanger.wav",
+   "after": "poteau…",
+   "i": 69,
+   "at": 31.36,
+   "dur": 1.3
+  },
+  {
+   "type": "wouf",
+   "file": "wouf_double.wav",
+   "after": "aboyait.",
+   "i": 77,
+   "at": 35.12,
+   "dur": 0.841
+  },
+  {
+   "type": "siuu",
+   "file": "siuu_maire.wav",
+   "after": "parfaite…",
+   "i": 114,
+   "at": 48.861,
+   "dur": 1.5
+  },
+  {
+   "type": "pause",
+   "after": "maire.",
+   "at": 54.961
+  },
+  {
+   "type": "wouf",
+   "file": "wouf_1.wav",
+   "after": "boulanger…",
+   "i": 149,
+   "at": 62.691,
+   "dur": 0.46
+  },
+  {
+   "type": "wouf",
+   "file": "wouf_2.wav",
+   "after": "mamie…",
+   "i": 151,
+   "at": 64.031,
+   "dur": 0.361
+  },
+  {
+   "type": "wouf",
+   "file": "wouf_1.wav",
+   "after": "police…",
+   "i": 153,
+   "at": 65.552,
+   "dur": 0.46
+  },
+  {
+   "type": "wouf",
+   "file": "wouf_double.wav",
+   "after": "aboyé.",
+   "i": 167,
+   "at": 72.492,
+   "dur": 0.841
+  }
+ ],
+ "total": 73.953
+}
