@@ -104,6 +104,10 @@ def extras(d, opts):
                       fill=(40, 24, 14, 255))
     if "stubble" in opts:  # barbe de trois jours très légère
         d.chord([c - 160, 290, c + 160, 480], 0, 180, fill=(90, 55, 35, 45))
+    if "sparkle" in opts:  # éclat sur les dents
+        x, y = c + 70, 330
+        d.polygon([(x, y - 34), (x + 9, y - 9), (x + 34, y), (x + 9, y + 9), (x, y + 34), (x - 9, y + 9),
+                   (x - 34, y), (x - 9, y - 9)], fill=WHITE, outline=INK)
     if "sweat" in opts:
         x, y = c + 190, 110
         d.polygon([(x, y - 45), (x - 26, y + 5), (x + 26, y + 5)], fill=SWEAT)
@@ -193,8 +197,8 @@ if __name__ == "__main__":
         "shock_red": ("shock", ["sweat"]),
         "chill_red_eyes": ("cool", ["sunglasses"]),
         # Ronaldo (caricature) : sourire éclatant, sourcils sûrs d'eux
-        "rona_grin": ("grin", ["confident", "stubble"]),
-        "rona_wink": ("wink_grin", ["confident", "stubble"]),
+        "rona_grin": ("grin", ["confident", "stubble", "sparkle"]),
+        "rona_wink": ("wink_grin", ["confident", "stubble", "sparkle"]),
         "rona_siuu": ("siuu", ["stubble"]),
         "rona_cool": ("grin", ["sunglasses", "stubble"]),
     }

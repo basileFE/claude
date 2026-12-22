@@ -477,6 +477,38 @@ def add_hair(ch, style, color, c):
         # boucle d'oreille diamant
         sphere(n + "_stud", 0.045, (x - 0.41, y + 0.02, z - 0.08), "#eaf6ff", parent=P, emit=0.6, seg=8)
         sphere(n + "_stud", 0.045, (x + 0.41, y + 0.02, z - 0.08), "#eaf6ff", parent=P, emit=0.6, seg=8)
+    elif style == "spiky_up":
+        # côtés courts + dessus volumineux en mèches relevées vers l'arrière (gel)
+        fade = "#2a1c14"
+        for sgn in (-1, 1):
+            box(n + "_fade", (0.06, 0.62, 0.36), (x + sgn * 0.405, y + 0.08, z + 0.2), fade, bevel=0.02, parent=P)
+        box(n + "_fadeback", (0.8, 0.08, 0.4), (x, y + 0.385, z + 0.2), fade, bevel=0.02, parent=P)
+        box(n + "_top", (0.8, 0.76, 0.16), (x, y + 0.02, z + 0.42), color, bevel=0.05, parent=P)
+        rnd = random.Random(7)
+        for i, dx in enumerate((-0.3, -0.15, 0.0, 0.15, 0.3)):
+            for j, dy in enumerate((-0.28, -0.05, 0.18)):
+                h = 0.34 - 0.07 * j + rnd.uniform(-0.03, 0.04) - 0.06 * abs(dx) / 0.3
+                box(n + "_spk", (0.17, 0.3, h), (x + dx, y + dy, z + 0.45 + h / 2), color, bevel=0.05, parent=P,
+                    rot=(math.radians(-38 + 8 * j), math.radians(-10 * dx / 0.3), 0))
+        sphere(n + "_stud", 0.045, (x - 0.41, y + 0.02, z - 0.08), "#eaf6ff", parent=P, emit=0.6, seg=8)
+        sphere(n + "_stud", 0.045, (x + 0.41, y + 0.02, z - 0.08), "#eaf6ff", parent=P, emit=0.6, seg=8)
+    elif style == "side_swept":
+        # côtés très courts + raie à droite, dessus volumineux rabattu en mèche vers la gauche (gel)
+        fade = "#3a281c"
+        for sgn in (-1, 1):
+            box(n + "_fade", (0.06, 0.62, 0.36), (x + sgn * 0.405, y + 0.08, z + 0.2), fade, bevel=0.02, parent=P)
+        box(n + "_fadeback", (0.8, 0.08, 0.4), (x, y + 0.385, z + 0.2), fade, bevel=0.02, parent=P)
+        box(n + "_top", (0.66, 0.74, 0.16), (x - 0.04, y + 0.03, z + 0.42), color, bevel=0.05, parent=P)
+        # grosses mèches qui partent de la raie (droite) et retombent vers la gauche
+        for i, dy in enumerate((-0.3, -0.12, 0.06, 0.24)):
+            h = 0.26 - 0.04 * i
+            box(n + "_mesh", (0.72, 0.2, h), (x - 0.06, y + dy, z + 0.5 + h / 2 - 0.02 * i), color, bevel=0.07,
+                parent=P, rot=(math.radians(-12), math.radians(16), math.radians(-6)))
+        # mèche avant qui tombe sur le côté gauche du front
+        box(n + "_frange", (0.34, 0.16, 0.3), (x - 0.28, y - 0.36, z + 0.42), color, bevel=0.07, parent=P,
+            rot=(0, math.radians(32), 0))
+        sphere(n + "_stud", 0.045, (x - 0.41, y + 0.02, z - 0.08), "#eaf6ff", parent=P, emit=0.6, seg=8)
+        sphere(n + "_stud", 0.045, (x + 0.41, y + 0.02, z - 0.08), "#eaf6ff", parent=P, emit=0.6, seg=8)
     elif style == "chef":
         box(n + "_band", (0.84, 0.8, 0.18), (x, y, z + 0.42), "#ffffff", bevel=0.04, parent=P)
         sphere(n + "_toque", 0.42, (x, y, z + 0.7), "#ffffff", parent=P, scale=(1, 1, 0.75))
