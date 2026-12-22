@@ -522,6 +522,29 @@ def add_hair(ch, style, color, c):
                 parent=P, rot=(math.radians(-24), 0, 0))
         sphere(n + "_stud", 0.045, (x - 0.41, y + 0.02, z - 0.08), "#eaf6ff", parent=P, emit=0.6, seg=8)
         sphere(n + "_stud", 0.045, (x + 0.41, y + 0.02, z - 0.08), "#eaf6ff", parent=P, emit=0.6, seg=8)
+    elif style == "twists":
+        # vanilles / petites dreads ondulées, mi-longues, en bataille (dessus et côtés)
+        box(n + "_cap", (0.82, 0.78, 0.12), (x, y + 0.01, z + 0.41), color, bevel=0.05, parent=P)
+        box(n + "_back", (0.82, 0.1, 0.5), (x, y + 0.38, z + 0.16), color, bevel=0.04, parent=P)
+        for sgn in (-1, 1):
+            box(n + "_side", (0.06, 0.62, 0.34), (x + sgn * 0.41, y + 0.06, z + 0.24), color, bevel=0.03, parent=P)
+        rnd = random.Random(11)
+        spots = [(dx, dy) for dx in (-0.32, -0.16, 0.0, 0.16, 0.32) for dy in (-0.3, -0.1, 0.1, 0.3)]
+        for dx, dy in spots:
+            L_ = rnd.uniform(0.26, 0.42)
+            tx = math.radians(rnd.uniform(-25, 25) + (35 if dy > 0.2 else (-28 if dy < -0.25 else 0)))
+            ty = math.radians(rnd.uniform(-15, 15) + dx / 0.32 * 40)
+            for k in range(3):  # 3 segments décalés = effet ondulé
+                off = 0.025 * (1 if k % 2 else -1)
+                box(n + "_tw", (0.085, 0.085, L_ / 3 + 0.02),
+                    (x + dx + off + math.sin(ty) * L_ * (k + 0.5) / 3, y + dy - math.sin(tx) * L_ * (k + 0.5) / 3,
+                     z + 0.45 + math.cos(tx) * L_ * (k + 0.5) / 3), color, bevel=0.025, parent=P,
+                    rot=(tx, ty, 0))
+        # quelques mèches qui tombent sur les côtés / la nuque
+        for dx, dy, z0 in ((-0.43, -0.05, 0.15), (0.43, 0.0, 0.12), (-0.43, 0.2, 0.1), (0.43, 0.22, 0.14),
+                           (-0.2, 0.42, 0.05), (0.15, 0.42, 0.02)):
+            box(n + "_tw", (0.085, 0.085, 0.3), (x + dx, y + dy, z + z0), color, bevel=0.025, parent=P,
+                rot=(math.radians(rnd.uniform(-10, 10)), math.radians(rnd.uniform(-10, 10)), 0))
     elif style == "waves":
         # cheveux très courts, ondulés (« waves »), ligne nette sur le front
         box(n + "_cap", (0.8, 0.77, 0.1), (x, y + 0.01, z + 0.4), color, bevel=0.04, parent=P)

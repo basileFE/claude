@@ -57,7 +57,7 @@ def speed(loc, rot=0, faces=("speed_grin", "speed_hype", "speed_bark", "speed_sh
     """Caricature de IShowSpeed : peau brun foncé, cheveux très courts ondulés, fine moustache,
     maillot rouge n°7 de fan (sans logo), short noir, baskets blanches."""
     c = Char("speed", loc, rot_z=0, skin="#5b3a29", shirt="#c8102e", pants="#1b1b1f",
-             shoes="#f4f4f4", hair="#121212", hair_style="waves", faces=faces)
+             shoes="#f4f4f4", hair="#141110", hair_style="twists", faces=faces)
     x, y, z = loc; H = c.hips
     text("speed_7b", "7", (x, y + 0.275, z + 1.3), size=0.55, color="#ffffff", parent=H,
          rot=(math.radians(90), 0, math.radians(180)))
