@@ -22,14 +22,14 @@ box("enseigne", (4.2, 0.1, 0.9), (0, 6.55, 6.6), "#c8102e", bevel=0.03)
 text("t_mairie", "MAIRIE", (0, 6.45, 6.6), size=0.7, color="#ffffff")
 cyl("horloge", 0.5, 0.1, (0, 6.5, 7.65), "#ffffff", verts=24, rot=(math.radians(90), 0, 0))
 # banderole en tissu tendue entre deux colonnes, légèrement ondulée
-for k in range(12):
-    x = -5.5 + k * 1.0 + 0.5
-    sag = 0.1 * math.sin(k / 11 * math.pi)
-    box("banderole", (1.02, 0.06, 1.6), (x, 6.2, 4.2 - sag), "#ffffff", bevel=0.01,
+for k in range(10):
+    x = -5.0 + k * 1.0 + 0.5
+    sag = 0.08 * math.sin(k / 9 * math.pi)
+    box("banderole", (1.02, 0.06, 1.05), (x, 6.2, 5.45 - sag), "#ffffff", bevel=0.01,
         rot=(math.radians(3 * math.sin(k * 1.3)), 0, 0))
-for x in (-5.55, 5.55):
-    cyl("corde", 0.02, 0.6, (x, 6.25, 5.1), "#8d6e63", verts=6)
-text("slogan", "C'EST NOTRE PROJET !", (0, 6.1, 4.15), size=0.95, color="#c8102e")
+for x in (-5.05, 5.05):
+    cyl("corde", 0.02, 0.4, (x, 6.25, 6.0), "#8d6e63", verts=6)
+text("slogan", "C'EST NOTRE PROJET !", (0, 6.1, 5.42), size=0.85, color="#c8102e")
 # drapeaux tricolores sur le toit
 for sx in (-4.5, 4.5):
     cyl("mat", 0.04, 1.8, (sx, 7.2, 7.9), "#b0bec5", verts=8)
@@ -51,9 +51,8 @@ for side in (-1, 1):
         L.cone("toit", 1.15, 1.0, (x, 8.5, h + 0.5), "#3e2723", verts=4, rot=(0, 0, math.pi / 4))
         for k in range(int(h // 1.3)):
             box("fen", (0.4, 0.05, 0.4), (x, 7.45, 1.0 + k * 1.2), "#fff59d", bevel=0.01)
-L.bunting((-14, 4, 2.9), (-6.5, 4, 2.9), n=8, z=2.9)
-L.bunting((6.5, 4, 2.9), (14, 4, 2.9), n=8, z=2.9)
-camera((0, -14.0, 4.6), (0, 6.5, 4.6), lens=32)
+
+camera((0, -10.0, 4.4), (0, 6.5, 3.6), lens=32)
 sc.eevee.taa_render_samples = 32
 L.setup_render(sc, W, H, 1, OUT)
 sc.render.filepath = os.path.join(OUT, f"banniere_{W}x{H}.png")

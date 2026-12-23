@@ -10,9 +10,9 @@ OUT = sys.argv[sys.argv.index("--") + 1]
 VAR = sys.argv[sys.argv.index("--") + 2]
 sc = L.reset(sky="#7fd1ff")
 L.sun(2.6, rot=(55, 0, 25))
-plane("sol", (40, 40), (0, 0, 0), color="#2f6bff" if VAR == "pdp" else "#2b3a67" if VAR in ("scene", "bleu") else "#e7b9a8")
+if VAR != "pdp": plane("sol", (40, 40), (0, 0, 0), color= "#2b3a67" if VAR in ("scene", "bleu") else "#e7b9a8")
 if VAR == "pdp":
-    box("fond", (14, 0.2, 10), (0, 3.0, 4), "#2f6bff", bevel=0)
+    sc.render.film_transparent = True  # fond blanc ajouté au montage
 elif VAR == "bleu":
     # fond bleu uni, bannière MAIRIE + slogan
     box("fond", (12, 0.2, 9), (0, 3.0, 4), "#2f6bff", bevel=0)
@@ -71,4 +71,5 @@ camera((0, -2.1, 2.45), (0, 0.6, 2.45), lens=34) if VAR not in ("bleu", "pdp") e
 sc.eevee.taa_render_samples = 32
 L.setup_render(sc, 1080, 1080, 1, OUT)
 sc.render.filepath = os.path.join(OUT, f"pdp_{VAR}.png")
+sc.render.image_settings.color_mode = "RGBA"
 bpy.ops.render.render(write_still=True)
