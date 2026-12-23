@@ -148,6 +148,7 @@ EXPR = {
     "wink_grin": ("happy", None, "grin"),
     "hype": ("wide", None, "bark"),
     "bark": ("squeeze", None, "bark"),
+    "meeting": ("squeeze", "angry", "shout"),
 }
 
 
@@ -234,6 +235,7 @@ if __name__ == "__main__":
         "cop_bark": ("bark", ["mustache"]),
         "cop_angry": ("angry", ["mustache"]),
         "baby_siuu": ("siuu", ["blush"]),
+        "pres_yell": ("meeting", ["blush"]),
     }
     for name, (e, o) in presets.items():
         make_face(e, o, os.path.join(out, name + ".png"))
