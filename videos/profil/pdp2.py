@@ -10,8 +10,14 @@ OUT = sys.argv[sys.argv.index("--") + 1]
 VAR = sys.argv[sys.argv.index("--") + 2]
 sc = L.reset(sky="#7fd1ff")
 L.sun(2.6, rot=(55, 0, 25))
-plane("sol", (40, 40), (0, 0, 0), color="#2b3a67" if VAR == "scene" else "#e7b9a8")
-if VAR == "scene":
+plane("sol", (40, 40), (0, 0, 0), color="#2b3a67" if VAR in ("scene", "bleu") else "#e7b9a8")
+if VAR == "bleu":
+    # fond bleu uni, bannière MAIRIE + slogan
+    box("fond", (12, 0.2, 9), (0, 3.0, 4), "#2f6bff", bevel=0)
+    box("banniere", (3.4, 0.1, 0.8), (0, 2.85, 4.25), "#e0202e", bevel=0.03)
+    text("t_mairie", "MAIRIE", (0, 2.78, 4.25), size=0.56, color="#ffffff")
+    text("slog", "C'EST NOTRE PROJET !", (0, 2.85, 3.55), size=0.34, color="#ffffff")
+elif VAR == "scene":
     # fond de scène de meeting : grand panneau bleu, texte blanc et rouge, projecteurs
     box("fond", (9, 0.2, 6), (0, 3.0, 3), "#1e3a8a", bevel=0)
     text("slog1", "C'EST NOTRE", (0, 2.85, 4.12), size=0.5, color="#ffffff")
@@ -48,7 +54,7 @@ box("plaque", (0.9, 0.03, 0.45), (0, -0.47, 0.75), "#f2c230", bevel=0.02)
 text("plaque_t", "LE MAIRE", (0, -0.5, 0.75), size=0.16, color="#1b2a4a")
 cyl("pied_micro", 0.02, 0.6, (0, -0.15, 1.35), "#222222", verts=8, rot=(math.radians(25), 0, 0))
 sphere("micro", 0.07, (0, -0.28, 1.62), "#222222", seg=10)
-for sx in (-1.6, 1.6):
+for sx in (() if VAR == "bleu" else (-1.6, 1.6)):
     cyl("hampe", 0.03, 3.2, (sx, 1.4, 1.6), "#b0bec5", verts=8)
     for k, col in enumerate(("#1e3a8a", "#ffffff", "#c8102e")):
         box("drap", (0.03, 0.45, 0.9), (sx, 1.18 + k * 0.45 - 0.45, 2.7), col, bevel=0)
@@ -57,9 +63,9 @@ for sx in (-1.6, 1.6):
 
 # confettis
 for i in range(40):
-    box("conf", (0.09, 0.02, 0.14), (r.uniform(-2.6, 2.6), r.uniform(-1, 2), r.uniform(0.5, 4.2)), r.choice(cols),
+    box("conf", (0.09, 0.02, 0.14), (r.uniform(-2.6, 2.6), r.uniform(-1, 2), r.uniform(0.5, 3.0 if VAR == "bleu" else 4.2)), r.choice(cols),
         bevel=0, rot=(r.uniform(0, 6), r.uniform(0, 6), 0))
-camera((0, -2.1, 2.45), (0, 0.6, 2.45), lens=34)
+camera((0, -2.1, 2.45), (0, 0.6, 2.45), lens=34) if VAR != "bleu" else camera((0, -2.2, 2.1), (0, 0.6, 2.1), lens=34)
 sc.eevee.taa_render_samples = 32
 L.setup_render(sc, 1080, 1080, 1, OUT)
 sc.render.filepath = os.path.join(OUT, f"pdp_{VAR}.png")
