@@ -31,7 +31,7 @@ box("cravate", (0.12, 0.06, 0.6), (x, y - 0.29, 1.3), "#24345e", bevel=0.01, par
 for sg in (-1, 1):
     box("revers", (0.12, 0.05, 0.6), (x + sg * 0.22, y - 0.28, 1.4), "#22345c", bevel=0.01, parent=c.hips, rot=(0, math.radians(sg * 12), 0))
     box("oreille", (0.08, 0.2, 0.26), (x + sg * 0.42, y, 2.08), "#e8b893", bevel=0.03, parent=c.head)
-c.pose(1, arms=(-165, -165), arms_side=(35, 35), head=(8, 0, 4))
+c.pose(1, arms=(-150, -150), arms_side=(30, 30), head=(6, 0, 4))
 # pupitre + micro + drapeaux
 box("pupitre", (1.4, 0.7, 1.1), (0, -0.1, 0.55), "#1b2a4a", bevel=0.05)
 box("plaque", (0.9, 0.03, 0.45), (0, -0.47, 0.75), "#f2c230", bevel=0.02)
@@ -43,15 +43,13 @@ for sx in (-1.6, 1.6):
     for k, col in enumerate(("#1e3a8a", "#ffffff", "#c8102e")):
         box("drap", (0.03, 0.45, 0.9), (sx, 1.18 + k * 0.45 - 0.45, 2.7), col, bevel=0)
 # bulle
-box("bulle", (2.3, 0.08, 1.0), (0, 0.4, 3.55), "#ffffff", bevel=0.25)
-L.cone("pointe", 0.18, 0.4, (0.35, 0.4, 2.95), "#ffffff", verts=3, rot=(math.radians(90), 0, 0))
-text("bulle_t", "C'EST NOTRE", (0, 0.33, 3.72), size=0.3, color="#1b2a4a")
-text("bulle_t2", "VILLE !!!", (0, 0.33, 3.33), size=0.38, color="#c8102e")
+
+
 # confettis
 for i in range(40):
     box("conf", (0.09, 0.02, 0.14), (r.uniform(-2.6, 2.6), r.uniform(-1, 2), r.uniform(0.5, 4.2)), r.choice(cols),
         bevel=0, rot=(r.uniform(0, 6), r.uniform(0, 6), 0))
-camera((0, -3.3, 2.4), (0, 0.6, 2.55), lens=36)
+camera((0, -1.75, 2.15), (0, 0.6, 1.95), lens=36)
 sc.eevee.taa_render_samples = 32
 L.setup_render(sc, 1080, 1080, 1, OUT)
 sc.render.filepath = os.path.join(OUT, f"pdp_{VAR}.png")
